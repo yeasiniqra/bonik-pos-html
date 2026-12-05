@@ -3,12 +3,6 @@
 @media only screen and (min-width: 1280px) and (max-width: 1439px) {}
 @media only screen and (min-width: 1024px) and (max-width: 1279px) {}
 
-@media all and (min-width:1441px){
-	.banner-overly-content {
-        top: 50%;
-        transform: translateY(-50%);
-    }
-}
 
 
 @media all and (max-width:1280px){
@@ -17,180 +11,444 @@
     }
 }
 
+@media all and (max-width:1199px){
+    /* feature cards: 4 columns get too narrow below desktop */
+    .tilesWrap {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    /* slider arrows sit outside the card; dots are enough here */
+    .testimonials .slick-prev,
+    .testimonials .slick-next {
+        display: none !important;
+    }
+}
 
 
-@media all and (max-width:991px){
+
+@media all and (max-width:1199px) and (min-width:1100px){
+    /* header: keep all links on one line */
+    .site-nav__links > li > a {
+        padding: 10px 10px;
+        font-size: 15px;
+    }
+}
+
+/* ===== Header: below 1100px the links move into a panel under the bar ===== */
+@media all and (max-width:1099px){
     .menu-toggle {
-        display: block;
-    }
-    .header-top {
-        display: none;
-    }
-    .address-content {
-        display: none;
-    }
-    .main-menu.off-canvas-menu {
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-start;
-        align-items: flex-start;
-        padding-left: 20px;
+        display: inline-flex;
     }
     .off-canvas-menu {
-        position: fixed;
-        top: 0;
-        left: -100%;
-        width: 250px;
-        height: 100%;
-        background-color: #333;
-        padding-top: 60px;
-        transition: left 0.3s ease-in-out;
-        z-index: 999;
-        overflow-x: hidden;
-        -webkit-transition: 0.5s;
-        -o-transition: 0.5s;
-        transition: 0.5s;
-    }
-
-    .off-canvas-menu.open {
-        left: 0;
-        -webkit-transition: 0.5s;
-        -o-transition: 0.5s;
-        transition: 0.5s;
-    }
-
-    .main-menu.off-canvas-menu ul.flex {
-        -webkit-box-orient: vertical;
-        -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-        flex-direction: column;
-        -webkit-box-align: start;
-        -ms-flex-align: start;
-        align-items: flex-start;
-        width: 90%;
-    }
-    .main-menu > ul li:hover > ul {
-        visibility: inherit;
-        opacity: inherit;
-        -webkit-transition: 0.6s;
-        -o-transition: 0.6s;
-        transition: 0.6s;
-        -webkit-transform: inherit;
-        -ms-transform: inherit;
-        transform: inherit;
-    }
-    .main-menu > ul ul {
-        position: relative;
-        top: 0;
-        left: 0;
-        background: 0 0;
-        padding: 0;
-        -webkit-transition: 0.9s;
-        -o-transition: 0.9s;
-        transition: 0.9s;
-        display: none;
-        min-width: inherit;
+        position: absolute;
+        top: calc(100% + 8px);
+        right: 0;
+        z-index: 2;
+        width: min(340px, 100%);
+        max-height: calc(100vh - 110px);
+        max-height: calc(100dvh - 110px);
+        overflow-y: auto;
+        padding: 8px;
+        box-sizing: border-box;
+        background: #fff;
+        border: 1px solid var(--line-color);
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.14);
+        visibility: hidden;
         opacity: 0;
-        transform: translateY(-10px);
+        transform: translateY(-8px);
+        transition: opacity 0.2s, transform 0.25s var(--ease), visibility 0.2s;
     }
-    .main-menu > ul ul.show {
+    .off-canvas-menu.open {
         visibility: visible;
         opacity: 1;
-        -webkit-transition: 0.9s !important;
-        -o-transition: 0.9s !important;
-        transition: 0.9s !important;
+        transform: none;
+    }
+    .site-nav__links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2px;
+    }
+    .site-nav__links > li > a {
+        justify-content: space-between;
+        padding: 12px 14px;
+        color: var(--secondary-text-color);
+    }
+    .site-nav__links > li:hover > a,
+    .site-nav__links > li:focus-within > a {
+        background: transparent;
+    }
+    .site-nav__links > li > a:hover {
+        background: #f1f5f9;
+    }
+    .site-nav__links > li:hover .site-nav__chev,
+    .site-nav__links > li:focus-within .site-nav__chev {
+        transform: none;
+    }
+    .site-nav__links > li > a[aria-expanded="true"] .site-nav__chev {
+        transform: rotate(180deg);
+    }
+    .site-nav__links .sub-menu,
+    .site-nav__links > li:hover > .sub-menu,
+    .site-nav__links > li:focus-within > .sub-menu {
+        position: static;
+        display: none;
+        min-width: 0;
+        margin: 2px 0 6px 14px;
+        padding: 2px 0 2px 8px;
+        border: 0;
+        border-left: 2px solid var(--line-color);
+        border-radius: 0;
+        box-shadow: none;
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+    }
+    .site-nav__links .sub-menu::before {
+        display: none;
+    }
+    .site-nav__links .sub-menu.show {
         display: block;
-        animation: slideIn 0.3s ease-in-out forwards;
-    }
-    @keyframes slideIn {
-        from {
-            opacity: 0;
-            transform: translateY(-12px);
-        }
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    }
-    .main-menu > ul > li > a {
-        padding: 10px 0px;
-        display: block;
-    }
-    .main-menu > ul > li {
-        margin-right: 0px;
-        border-bottom: 1px solid #864e4e;
-        width: 100%;
-    }
-    .main-menu > ul > li:last-child {
-        border: none;
-    }
-    .main-menu > ul ul li {
-        border-bottom: 1px solid #864e4e;
-    }
-    .main-menu > ul > li ul.sub-menu > li > a {
-        color: #fff;
-    }
-    .header-area.sticky-menu .main-menu {
-        padding: 0px;
-        padding-top: 60px;
-        padding-left: 20px;
+        animation: fadeIn 0.25s both;
     }
     .overlay {
         position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background-color: rgba(0, 0, 0, 0.6);
-        display: none;
-        z-index: -9;
-    }
-    .main-menu > ul > li:last-child a {
-        width: 100px;
-        text-align: center;
-        margin-top: 6px;
+        inset: 0;
+        z-index: 98;
+        display: block;
+        background: rgba(15, 23, 42, 0.45);
+        visibility: hidden;
+        opacity: 0;
+        transition: opacity 0.25s, visibility 0.25s;
     }
     .overlay.active {
-        display: block;
+        visibility: visible;
+        opacity: 1;
     }
-    .header-area.sticky-menu .logo-area {
-        display: block;
-    }
-    .header-area.sticky-menu .main-menu > ul > li > a {
-        color: #fff;
-    }
-    .header-area.sticky-menu .menu-toggle i{
-        color: #000;
-    }
-
-  
-    /* When the sticky menu is active */
-    .header-area.sticky-menu .isNormal {
-        display: none;
-    }
-
-    .header-area.sticky-menu .isSticky {
-        display: block;
-    }
-
-    /* When the sticky menu is not active */
-    .header-area .isNormal {
-        display: block;
-    }
-
-    .header-area .isSticky {
-        display: none;
-    }
-
-      
 }
 
+/* header on small phones: tighter bar so logo, quote button and menu toggle fit on one row */
 @media all and (max-width:767px){
-	
+    .site-nav {
+        width: 100%;
+    }
+}
+@media all and (max-width:420px){
+    .site-nav__in {
+        gap: 8px;
+        padding-left: 12px;
+    }
+    .site-nav__logo {
+        gap: 8px;
+        font-size: 1.05rem;
+    }
+    .site-nav__actions {
+        gap: 6px;
+    }
+    .site-nav__cta {
+        padding: 0 14px;
+        font-size: 15px;
+    }
+}
+@media all and (max-width:339px){
+    .site-nav__logo span {
+        display: none;
+    }
+}
+
+@media all and (max-width:991px){
+    .address-content {
+        display: none;
+    }
+}
+
+/* ===== Layout: tablet and below ===== */
+@media all and (max-width:991px){
+    .section-title h2,
+    .our__product_area .section-title h2 {
+        width: 100%;
+    }
+
+    /* Hero: play button sits beside the CTA */
+    .banner-content-main {
+        position: relative;
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .banner-content-right {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+    }
+    .video-main-popup {
+        margin-left: 0;
+    }
+    .video-play-btn {
+        width: 60px;
+        height: 60px;
+        line-height: 60px;
+    }
+    .video-play-btn i {
+        font-size: 20px;
+        top: 2px;
+    }
+    .waves {
+        width: 130px;
+        height: 130px;
+        right: -35px;
+        bottom: -35px;
+    }
+
+    /* Product tabs wrap into pills */
+    .tab-container,
+    .tab__grid .tab-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        padding-top: 24px;
+    }
+    .tab-container > .tab,
+    .tab__grid .tab {
+        width: auto;
+        margin: 0;
+        padding: 10px 18px;
+        border: 1px solid var(--line-color);
+        border-radius: 30px;
+        background: #fff;
+        font-size: 14.5px;
+        line-height: 1.3;
+    }
+    .tab-container > .tab.active {
+        border-color: var(--link-color);
+        background: var(--link-color);
+        color: #fff;
+    }
+    .dropdown-toggle {
+        padding: 10px 18px;
+        border: 1px solid var(--line-color);
+        border-radius: 30px;
+        background: #fff;
+        font-family: inherit;
+        font-size: 14.5px;
+        line-height: 1.3;
+    }
+    .dropdown-toggle:after {
+        display: none;
+    }
+    .dropdown-menu {
+        top: calc(100% + 8px);
+    }
+    .tab__inner-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-top: 32px;
+    }
+    .tab__overly-image {
+        right: -4%;
+        width: 48%;
+    }
+    .tab__inner-content-left .btn-primary {
+        margin-top: 24px;
+    }
+
+    /* About (black) rows stack, image first */
+    .about__main-content,
+    .about__main-content.grid_2x.about__row-reverse {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .about__image,
+    .about__main-content.grid_2x.about__row-reverse .about__image {
+        width: 100%;
+        max-width: 420px;
+        border: 0;
+        padding: 28px 0 20px;
+    }
+    .about__row-reverse .about__image {
+        order: -1;
+    }
+    .about__content {
+        padding-bottom: 28px;
+    }
+
+    /* Pharmacy page */
+    .about-pos-content {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    .tab__grid {
+        grid-template-columns: 1fr;
+    }
+    .tab__grid .product_tab_content {
+        padding: 32px 28px;
+    }
+}
+
+/* ===== Layout: phones ===== */
+@media all and (max-width:767px){
+    .container {
+        max-width: 100%;
+        width: auto;
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+    .pt-40 {
+        padding-top: 24px;
+    }
+    .pb {
+        padding-bottom: 28px;
+    }
+    .grid_2x,
+    .faq__area .grid_2x {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .faq__accordion {
+        margin: 0 auto;
+    }
+    .accordion-header {
+        padding: 14px 16px;
+        font-size: 16px;
+    }
+    .accordion-content {
+        padding: 0 16px;
+    }
+
+    :root {
+        --hero-pad-top: 92px;
+        --hero-pad-bottom: 32px;
+    }
+    .banner-content-inner > h1 {
+        padding: 12px 0;
+    }
+    .banner-content-inner > p {
+        font-size: 15.5px;
+        line-height: 1.65;
+    }
+    .lines {
+        margin: 22px 0;
+    }
+
+    .tilesWrap {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 20px;
+        row-gap: 36px;
+        margin: 36px auto 0;
+    }
+    .tab__inner-content-left p {
+        font-size: 16px;
+    }
+
+    .why-best-left,
+    .why-best-right {
+        box-sizing: border-box;
+    }
+    .why-best-left {
+        min-width: 100%;
+        padding: 48px 24px;
+    }
+    .why-best-left h2 {
+        font-size: 28px;
+    }
+    .why-best-right {
+        flex-basis: 100%;
+        padding: 28px 20px;
+    }
+    .highlight-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 32px;
+    }
+    .highlight-card:nth-child(2n) .highlight-content {
+        border-right: none;
+    }
+    .highlight-content h3 {
+        font-size: 40px;
+    }
+    .highlight-content p {
+        font-size: 15px;
+    }
+    .get-in-tuch-common {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+    }
 }
 
 @media all and (max-width:575px){
-	
+    .btn-primary a {
+        padding: 13px 28px;
+        font-size: 15px;
+    }
+    .tilesWrap {
+        grid-template-columns: 1fr;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    .services .card-bx {
+        min-height: 240px;
+    }
+    .key-features-items {
+        padding: 20px 18px;
+    }
+    .tab__grid .product_tab_content {
+        padding: 28px 20px;
+    }
+    blockquote.ps-blockquote {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 22px;
+    }
+    .copy-image img {
+        width: 90px;
+        left: 0;
+    }
+    .copy-content {
+        padding-left: 0;
+    }
+}
+
+/* hero on short screens (phones held sideways, small laptop windows): tighter text so the banner still fits the window */
+@media all and (max-height:560px) and (min-width:480px){
+    :root {
+        --hero-min: 340px;
+        --hero-pad-top: 84px;
+        --hero-pad-bottom: 16px;
+    }
+    .banner-content-inner > h1 {
+        padding: 4px 0;
+        font-size: clamp(26px, 5.5vh + 6px, 40px);
+    }
+    .banner-content-inner > p {
+        font-size: 14.5px;
+        line-height: 1.55;
+    }
+    .lines {
+        margin: 12px 0;
+    }
+    .button-group {
+        padding-top: 0;
+    }
+    .btn-primary a {
+        padding: 11px 24px;
+        font-size: 15px;
+    }
+    .video-play-btn {
+        width: 52px;
+        height: 52px;
+        line-height: 52px;
+    }
+    .waves {
+        width: 110px;
+        height: 110px;
+        right: -29px;
+        bottom: -29px;
+    }
 }
 
 @media all and (max-width:413px){

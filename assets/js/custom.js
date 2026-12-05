@@ -1,6 +1,12 @@
 $(document).ready(function(){
-    //aos js
-    AOS.init();
+    //aos js: reveal sections once while scrolling (off for users who prefer reduced motion)
+    AOS.init({
+        once: true,
+        duration: 700,
+        easing: 'ease-out-cubic',
+        offset: 60,
+        disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    });
 
 	//slick slider js
 	var $customSlide = $(".custom-slide")
@@ -116,7 +122,13 @@ $(document).ready(function(){
         variableWidth: true,
         arrows: false
     });
-	
+
+    // sliders are measured at DOM ready; re-measure once images and web fonts have settled the layout
+    $(window).on('load', function(){
+        $('.custom-slide.slick-initialized, .swiper-wrapper.slick-initialized').slick('setPosition');
+        AOS.refresh();
+    });
+
 });
 
 

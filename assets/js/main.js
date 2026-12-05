@@ -2,45 +2,50 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-/*** Off-canvas mobile menu ***/
+/*** Mobile menu: the nav panel under the header bar ***/
 const menu = document.querySelector('.off-canvas-menu');
 const overlay = document.querySelector('.overlay');
 const menuToggle = document.querySelector('.menu-toggle');
 
 if (menu && overlay && menuToggle) {
-
-  // define globally (inside if block but before event listeners)
-  const toggleMenu = () => {
-    menu.classList.toggle('open');
-    overlay.classList.toggle('active');
+  const setMenu = (open) => {
+    menu.classList.toggle('open', open);
+    overlay.classList.toggle('active', open);
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   };
 
   menuToggle.addEventListener('click', (e) => {
-    e.stopPropagation(); 
-    toggleMenu();
+    e.stopPropagation();
+    setMenu(!menu.classList.contains('open'));
   });
 
-  overlay.addEventListener('click', () => {
-    menu.classList.remove('open');
-    overlay.classList.remove('active');
-  });
+  overlay.addEventListener('click', () => setMenu(false));
 
-  // Close when clicking outside menu and toggle button
+  // Close when clicking outside the menu and the toggle button
   window.addEventListener('click', (event) => {
-    if (!menu.contains(event.target) && event.target !== menuToggle) {
-      menu.classList.remove('open');
-      overlay.classList.remove('active');
+    if (menu.classList.contains('open') && !menu.contains(event.target) && !menuToggle.contains(event.target)) {
+      setMenu(false);
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu.classList.contains('open')) {
+      setMenu(false);
+      menuToggle.focus();
     }
   });
 }
 
 
   /*** Mobile dropdown menu ***/
-  document.querySelectorAll(".menu-item-has-children > a").forEach(link => {
-    link.addEventListener("click", (e) => {
+  document.querySelectorAll('.menu-item-has-children > a').forEach(link => {
+    link.addEventListener('click', (e) => {
       e.preventDefault();
-      const subMenu = link.parentNode.querySelector(".sub-menu");
-      if (subMenu) subMenu.classList.toggle("show");
+      const subMenu = link.parentNode.querySelector('.sub-menu');
+      if (!subMenu) return;
+      const open = subMenu.classList.toggle('show');
+      link.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   });
 
@@ -147,25 +152,39 @@ if (menu && overlay && menuToggle) {
   }
 
   /*** Accordion ***/
-  document.querySelectorAll('.accordion-header').forEach(button => {
+  const setAccordion = (button, open) => {
+    const content = button.nextElementSibling;
+    button.classList.toggle('active', open);
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    content.setAttribute('aria-hidden', open ? 'false' : 'true');
+    content.style.maxHeight = open ? content.scrollHeight + 'px' : 0;
+    button.querySelector('.toggle-icon').textContent = open ? '-' : '+';
+  };
+
+  const accordionHeaders = document.querySelectorAll('.accordion-header');
+  accordionHeaders.forEach(button => {
+    // panels marked open in the markup get their real height
+    if (button.classList.contains('active')) setAccordion(button, true);
+
     button.addEventListener('click', () => {
       const active = document.querySelector('.accordion-header.active');
-      if (active && active !== button) {
-        active.classList.remove('active');
-        active.nextElementSibling.style.maxHeight = 0;
-        active.querySelector('.toggle-icon').textContent = '+';
-      }
-
-      button.classList.toggle('active');
-      const content = button.nextElementSibling;
-      if (button.classList.contains('active')) {
-        content.style.maxHeight = content.scrollHeight + 'px';
-        button.querySelector('.toggle-icon').textContent = '-';
-      } else {
-        content.style.maxHeight = 0;
-        button.querySelector('.toggle-icon').textContent = '+';
-      }
+      if (active && active !== button) setAccordion(active, false);
+      setAccordion(button, !button.classList.contains('active'));
     });
+  });
+
+  // keep open panels fitting their text once web fonts load and when the layout width changes
+  const refreshOpenPanels = () => {
+    document.querySelectorAll('.accordion-header.active').forEach(button => {
+      const content = button.nextElementSibling;
+      content.style.maxHeight = content.scrollHeight + 'px';
+    });
+  };
+  let accordionResize;
+  window.addEventListener('load', refreshOpenPanels);
+  window.addEventListener('resize', () => {
+    clearTimeout(accordionResize);
+    accordionResize = setTimeout(refreshOpenPanels, 150);
   });
 
   /*** Product Tabs ***/
@@ -179,8 +198,12 @@ if (menu && overlay && menuToggle) {
       tab.addEventListener('click', () => {
         const target = tab.getAttribute('data-tab');
 
-        tabs.forEach(t => t.classList.remove('active'));
+        tabs.forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
         tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
 
         contents.forEach(content => {
           content.classList.remove('active');

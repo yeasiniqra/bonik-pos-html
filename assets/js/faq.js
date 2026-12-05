@@ -27,6 +27,8 @@
 //   });
 // });
 
+/* Notes kept as a comment: as plain text they were a syntax error that stopped this file loading.
+
 ========= Mach Menament System ===========
 1. User Registion & login
 2. User Monthly manegar Select / EXP : yeasin - > Novembar -> start date - end date
@@ -53,13 +55,4 @@ Now i want to you read the requirment if need any change do Or suggest me better
 Also want project stacture and database design.
 
 Note : I want work hints not code.
-
-
-
-
-
-
-
-
-
-
+*/

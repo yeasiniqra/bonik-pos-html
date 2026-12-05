@@ -95,98 +95,52 @@
         <!--===========================================
                 Start header area
          =============================================-->
-        <header id="header" class="header-area">
-            <!-- Top Header Contact & Social -->
-            <div class="header-top-parent">
-                <div class="container">
-                <div class="header-top flex flex-between">
-                    
-                    <!-- Contact Info -->
-                    <div class="header-contact-info">
-                    <ul class="flex">
-                        <li>
-                        <a href="mailto:info@bonikpos.com" aria-label="Email Bonik POS Support">
-                            <i class="fas fa-envelope" aria-hidden="true"></i> info@bonikpos.com
-                        </a>
-                        </li>
-                        <li>
-                        <a href="tel:+8801778772327" aria-label="Call Bonik POS Support">
-                            <i class="fas fa-mobile-alt" aria-hidden="true"></i> +88 01778-772327
-                        </a>
-                        </li>
-                    </ul>
-                    </div>
-
-                    <!-- Social Media -->
-                    <div class="header-social-media">
-                    <ul class="flex">
-                        <li><a href="https://www.facebook.com/iqrasys" target="_blank" rel="noopener" aria-label="Visit our Facebook Page"><i class="fab fa-facebook-f" aria-hidden="true"></i></a></li>
-                        <li><a href="https://wa.me/+8801778772327" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.linkedin.com/company/iqrasys-solutions-limited/" target="_blank" rel="noopener" aria-label="Visit our LinkedIn Profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.youtube.com/channel/UCF9lla7cAj0VqA4HD38vg7Q" target="_blank" rel="noopener" aria-label="Visit our YouTube Channel"><i class="fab fa-youtube" aria-hidden="true"></i></a></li>
-                        <li><a href="https://twitter.com/Iqrasysltd" target="_blank" rel="noopener" aria-label="Follow us on Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
-                    </ul>
-                    </div>
-
-                </div>
-                </div>
-            </div>
-
-            <!-- Main Header -->
-            <div class="container">
-                <div class="header-main-content flex-between">
-
+        <header id="header" class="header-area site-nav">
+            <div class="site-nav__in">
                 <!-- Logo -->
-                <div class="logo">
-                    <a class="fixed-logo" href="/" aria-label="Bonik POS Home">
-                    <img loading="lazy" src="assets/images/white-logo.png" alt="Bonik POS Software White Logo" />
-                    </a>
-                    <a class="scroll-logo" href="/" aria-label="Bonik POS Home">
-                    <img loading="lazy" src="assets/images/logo-withbg.png" alt="Bonik POS Software Black Logo" />
-                    </a>
-                </div>
+                <a class="site-nav__logo" href="/" aria-label="Bonik POS home">
+                    <img src="assets/images/logo-withbg.png" alt="" width="34" height="34" />
+                    <span>Bonik POS</span>
+                </a>
 
-                <!-- Mobile Menu Toggle -->
-                <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation menu">
-                    <img class="isSticky" src="assets/images/menu.png" alt="Menu Icon" />
-                    <img class="isNormal" src="assets/images/mobile1.png" alt="Menu Icon" />
-                </button>
-
-                <!-- Navigation -->
-                <nav class="main-menu off-canvas-menu" aria-label="Main Navigation">
-                    <ul class="flex">
-                    <li><a href="/" aria-label="Go to Home Page">Home</a></li>
-                    <li><a href="/about" aria-label="Learn more About Us">About</a></li>
-                    <li><a href="/products" aria-label="View Our Products">Our Product</a></li>
-                    
-                    <li class="menu-item-has-children">
-                        <a href="#" aria-haspopup="true" aria-expanded="false">
-                        <span class="text-warp">
-                            Our Services
-                            <small class="nav-arrow"><i class="fas fa-angle-down" aria-hidden="true"></i></small>
-                        </span>
-                        </a>
-                        <ul class="sub-menu" aria-label="Our Services Submenu">
-                        <li><a href="/services/pharmacy-pos">Bonik Pharmacy POS Software</a></li>
-                        <li><a href="/services/retail-pos">Bonik Retail POS Software</a></li>
-                        <li><a href="/services/hospital-management">Hospital Management Software</a></li>
-                        <li><a href="/services/school-management">School & Coaching Management</a></li>
-                        <li><a href="/services/ecommerce">E-commerce Solution</a></li>
-                        <li><a href="/services/erp">ERP Solution</a></li>
-                        <li><a href="/services/web-development">Website Design & Development</a></li>
-                        </ul>
-                    </li>
-
-                    <li><a href="/software" aria-label="Explore Software">Software</a></li>
-                    <li><a href="/blog" aria-label="Explore blog">Blog</a></li>
-                    <li><a href="/contact" aria-label="Contact Us">Contact Us</a></li>
-                    <li><a href="/get-a-quote" aria-label="Get a Quote">Get A Quote</a></li>
+                <!-- Navigation: inline on desktop, a drop-down panel on tablet and mobile -->
+                <nav class="main-menu off-canvas-menu" id="main-menu" aria-label="Main Navigation">
+                    <ul class="site-nav__links">
+                        <li><a href="/" aria-label="Go to Home Page">Home</a></li>
+                        <li><a href="/about" aria-label="Learn more About Us">About</a></li>
+                        <li><a href="/products" aria-label="View Our Products">Our Product</a></li>
+                        <li class="menu-item-has-children">
+                            <a href="#" aria-haspopup="true" aria-expanded="false">
+                                Our Services
+                                <svg class="site-nav__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </a>
+                            <ul class="sub-menu" aria-label="Our Services Submenu">
+                                <li><a href="/services/pharmacy-pos">Bonik Pharmacy POS Software</a></li>
+                                <li><a href="/services/retail-pos">Bonik Retail POS Software</a></li>
+                                <li><a href="/services/hospital-management">Hospital Management Software</a></li>
+                                <li><a href="/services/school-management">School &amp; Coaching Management</a></li>
+                                <li><a href="/services/ecommerce">E-commerce Solution</a></li>
+                                <li><a href="/services/erp">ERP Solution</a></li>
+                                <li><a href="/services/web-development">Website Design &amp; Development</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/software" aria-label="Explore Software">Software</a></li>
+                        <li><a href="/blog" aria-label="Explore blog">Blog</a></li>
+                        <li><a href="/contact" aria-label="Contact Us">Contact Us</a></li>
                     </ul>
-                    <div class="overlay" onclick="toggleMenu()" aria-hidden="true"></div>
                 </nav>
+
+                <div class="site-nav__actions">
+                    <a class="site-nav__cta" href="/get-a-quote" aria-label="Get a Quote">Get A Quote</a>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="main-menu" aria-expanded="false">
+                        <svg class="menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                        <svg class="menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                    </button>
                 </div>
             </div>
         </header>
+        <div class="overlay" aria-hidden="true"></div>
 
         <!--===========================================
                 End header area
@@ -201,16 +155,32 @@
                     <!-- Banner Slider -->
                     <div class="custom-slide" role="region" aria-label="POS Software Image Slider">
                         <div class="custom-slide-item">
-                            <img src="assets/images/banner/big_hero_2.png" alt="Bonik POS dashboard interface" loading="lazy" />
+                            <picture>
+                                <!-- portrait screens (phones, upright tablets) get the tall artwork -->
+                                <source media="(max-aspect-ratio: 1/1)" srcset="assets/images/banner/m1.png" width="1024" height="1536" />
+                                <img src="assets/images/banner/b1.png" alt="Digital technology circuit illustration" width="1980" height="794" fetchpriority="high" />
+                            </picture>
                         </div>
                         <div class="custom-slide-item">
-                             <img src="assets/images/banner/slider1.jpg" alt="Retail shop using Bonik POS software" loading="lazy" />
+                            <picture>
+                                <!-- portrait screens (phones, upright tablets) get the tall artwork -->
+                                <source media="(max-aspect-ratio: 1/1)" srcset="assets/images/banner/m2.png" width="1024" height="1536" />
+                                <img src="assets/images/banner/b2.png" alt="Connected data network illustration" width="1980" height="794" loading="lazy" />
+                            </picture>
                         </div>
                         <div class="custom-slide-item">
-                            <img src="assets/images/banner/b1.jpg" alt="Super shop cashier with POS system" loading="lazy" />
+                            <picture>
+                                <!-- portrait screens (phones, upright tablets) get the tall artwork -->
+                                <source media="(max-aspect-ratio: 1/1)" srcset="assets/images/banner/m3.png" width="1024" height="1536" />
+                                <img src="assets/images/banner/b3.png" alt="Global business network illustration" width="1980" height="794" loading="lazy" />
+                            </picture>
                         </div>
                         <div class="custom-slide-item">
-                            <img src="assets/images/banner/b3.jpg" alt="POS software solution for businesses" loading="lazy" />
+                            <picture>
+                                <!-- portrait screens (phones, upright tablets) get the tall artwork -->
+                                <source media="(max-aspect-ratio: 1/1)" srcset="assets/images/banner/m4.png" width="1024" height="1536" />
+                                <img src="assets/images/banner/b4.png" alt="POS terminal on a pharmacy counter" width="1980" height="794" loading="lazy" />
+                            </picture>
                         </div>
                     </div>
                     <!-- End Banner Slider -->
@@ -278,14 +248,14 @@
             =============================================-->
             <section class="our__product_area section-padding bg" aria-labelledby="product-heading">
                 <div class="container">
-                    <div class="section-title">
+                    <div class="section-title" data-aos="fade-up">
                         <h2 id="product-heading">
                             We Offer Industry-Specific POS Software to Boost Your Business
                         </h2>
                     </div>
 
                     <!-- Tab Navigation -->
-                    <div class="tab-container" role="tablist" aria-label="Industry Specific POS Tabs">
+                    <div class="tab-container" data-aos="fade-up" data-aos-delay="100" role="tablist" aria-label="Industry Specific POS Tabs">
                         <button class="tab active" data-tab="tab1" id="tab-btn-1" role="tab" aria-selected="true" aria-controls="tab1">Pharmacy</button>
                         <button class="tab" data-tab="tab2" id="tab-btn-2" role="tab" aria-selected="false" aria-controls="tab2">Super Shop</button>
                         <button class="tab" data-tab="tab3" id="tab-btn-3" role="tab" aria-selected="false" aria-controls="tab3">Restaurant</button>
@@ -529,13 +499,13 @@
             =============================================-->
             <section id="about-bonik-pos-software" class="about__area">
                 <div class="container">
-                    <div class="section-title title-center">
+                    <div class="section-title title-center" data-aos="fade-up">
                         <h2>The Leading POS Software for Retail in Bangladesh</h2>
                         <p>Empower Your Business with BONIK POS Software</p>
                     </div>
 
                     <!-- First Row -->
-                    <div class="about__main-content grid_2x mt-40">
+                    <div class="about__main-content grid_2x mt-40" data-aos="fade-up">
                     <div class="about__image">
                         <img src="assets/images/product/abt1.png" 
                             alt="BONIK POS Software Dashboard and Features" 
@@ -549,7 +519,7 @@
                     </div>
 
                     <!-- Second Row -->
-                    <div class="about__main-content grid_2x about__row-reverse">
+                    <div class="about__main-content grid_2x about__row-reverse" data-aos="fade-up">
                         <div class="about__content">
                             <p>
                                 At BONIK, we pride ourselves on delivering top-notch, <strong>customized solutions</strong> that streamline your business processes, enhance efficiency, and drive growth. Our team of experts continuously innovates to ensure that BONIK remains the <strong>best POS software</strong> in the market, empowering your business with cutting-edge technology and unparalleled support. Choose BONIK and experience the future of <strong>POS software today</strong>! 
@@ -575,7 +545,7 @@
             =============================================-->
             <!-- <section class="features__area section-padding">
                 <div class="container">
-                    <div class="section-title title-center">
+                    <div class="section-title title-center" data-aos="fade-up">
                         <h2>Features of BONIK POS Software</h2>
                     </div>
 
@@ -713,7 +683,7 @@
             <section class="features__area section-padding" id="bonik-pos-features">
                 <div class="container">
                     <!-- Section Heading -->
-                    <div class="section-title title-center">
+                    <div class="section-title title-center" data-aos="fade-up">
                     <h2>Explore All BONIK POS Features</h2>
                     <p>Discover how BONIK POS empowers businesses to manage sales, inventory, accounting, HR, and customer relationships with efficiency and ease.</p>
                     </div>
@@ -722,7 +692,7 @@
                     <div class="features__main-content">
                        <ul class="tilesWrap">                        
                             <!-- User-Friendly Interface -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="0">
                                 <h3><i class="fas fa-desktop" aria-hidden="true"></i> User-Friendly Interface</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Intuitive navigation</li>
@@ -735,7 +705,7 @@
                             </li>
 
                             <!-- Sales Management -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="80">
                                 <h3><i class="fas fa-shopping-cart" aria-hidden="true"></i> Sales Management</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Quick checkout process</li>
@@ -748,7 +718,7 @@
                             </li>
 
                             <!-- Inventory Management -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="160">
                                 <h3><i class="fas fa-archive" aria-hidden="true"></i> Inventory Management</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i>Real-time inventory tracking</li>
@@ -761,7 +731,7 @@
                             </li>
 
                             <!-- AI Features -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="240">
                                 <h3><i class="fas fa-cogs" aria-hidden="true"></i> AI-Powered Features</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Predictive analytics for inventory</li>
@@ -774,7 +744,7 @@
                             </li>
 
                             <!-- CRM -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="0">
                                 <h3><i class="fas fa-users" aria-hidden="true"></i> Customer Relationship Management (CRM)</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Comparative sales analysis</li>
@@ -787,7 +757,7 @@
                             </li>
 
                             <!-- HRIS -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="80">
                                 <h3><i class="fas fa-user" aria-hidden="true"></i> HR Information System (HRIS)</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Employee information records</li>
@@ -800,7 +770,7 @@
                             </li>
 
                             <!-- General Account -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="160">
                                 <h3><i class="fas fa-book" aria-hidden="true"></i> General Accounting</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Financial tracking</li>
@@ -813,7 +783,7 @@
                             </li>
 
                             <!-- Reporting & Analytics -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="240">
                                 <h3><i class="fas fa-tasks" aria-hidden="true"></i> Reporting & Analytics</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Sales reports</li>
@@ -826,7 +796,7 @@
                             </li>
 
                             <!-- Security Features -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="0">
                                 <h3><i class="fas fa-lock" aria-hidden="true"></i> Security Features</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> User access control</li>
@@ -838,7 +808,7 @@
                             </li>
 
                             <!-- Customer Support -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="80">
                                 <h3><i class="fas fa-headphones" aria-hidden="true"></i> Customer Support</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> 7-day support</li>
@@ -850,7 +820,7 @@
                             </li>
 
                             <!-- Accessibility -->
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="160">
                                 <h3><i class="fas fa-wheelchair" aria-hidden="true"></i> Accessibility</h3>
                                 <ul>
                                     <li><i class="fas fa-angle-double-right"></i> Multi-device compatibility</li>
@@ -971,19 +941,19 @@
             =============================================-->       
                 <section class="faq__area section-padding" id="faq" aria-labelledby="faq-title">
                     <div class="container">
-                        <div class="section-title">
+                        <div class="section-title" data-aos="fade-up">
                             <h2 id="faq-title">Frequently Asked Questions</h2>
                             <p class="subtitle">Find quick answers to the most common questions about BONIK POS.</p>
                         </div>
 
                         <div class="grid_2x pt-40" role="region" aria-label="FAQ Accordion">
-                            <div class="faq__accordion">
+                            <div class="faq__accordion" data-aos="fade-up" data-aos-delay="0">
                                 <article class="accordion-item">
                                     <button class="accordion-header active" aria-expanded="true">
                                         <span>Why should I choose BONIK POS?</span>
                                         <span class="toggle-icon" aria-hidden="true">-</span>
                                     </button>
-                                    <div class="accordion-content" style="max-height: 100px;" aria-hidden="false">
+                                    <div class="accordion-content" aria-hidden="false">
                                         <p>
                                             Transparency, low rates, smart tools, and amazing service! Many merchants have been dragged through the mud by their prior processor with hidden fees and terrible service. We've built our reputation on being the
                                             opposite — building long-term relationships and offering the payment service you've been looking for.
@@ -1028,7 +998,7 @@
                                 </article>
                             </div>
 
-                            <div class="faq__accordion">
+                            <div class="faq__accordion" data-aos="fade-up" data-aos-delay="120">
                                 <article class="accordion-item">
                                     <button class="accordion-header" aria-expanded="false">
                                         <span>Do you provide customer support?</span>
@@ -1091,11 +1061,11 @@
             <section style="display: none;" class="testimonials section-padding bg">
                 <div class="container">
                     <!-- section title -->
-                    <div class="section-title title-center">
+                    <div class="section-title title-center" data-aos="fade-up">
                         <h2>Testimonials</h2>
                     </div>
 
-                    <div class="testimonials-slider swiper pt-40">
+                    <div class="testimonials-slider swiper pt-40" data-aos="fade-up" data-aos-delay="100">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
                                 <div class="testimonial-item">
@@ -1171,10 +1141,10 @@
             <section id="testimonials" class="testimonials section-padding bg">
                 <div class="container">
                     <!-- section title -->
-                    <div class="section-title title-center">
+                    <div class="section-title title-center" data-aos="fade-up">
                         <h2>Testimonials</h2>
                     </div>
-                    <div class="testimonials-slider swiper pt-40">
+                    <div class="testimonials-slider swiper pt-40" data-aos="fade-up" data-aos-delay="100">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
                                 <div class="testimonial-card">
@@ -1239,7 +1209,7 @@
             =============================================-->
             <section class="software-copywrite-area section-padding">
                 <div class="container">
-                    <div class="copywrite-content">
+                    <div class="copywrite-content" data-aos="fade-up">
                         <blockquote class="ps-blockquote">
                             <div class="copy-image">
                                 <img src="assets/images/copyWarnning.png" alt="copyWarnning &amp; Customize Software Development" />
