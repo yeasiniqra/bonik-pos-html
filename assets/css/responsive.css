@@ -413,8 +413,8 @@
     }
 }
 
-/* hero on short screens (phones held sideways, small laptop windows): tighter text so the banner still fits the window */
-@media all and (max-height:560px) and (min-width:480px){
+/* hero on short screens (phones held sideways, small laptop windows): tighter text so the banner still fits the window; desktops are excluded, they do not fit the window */
+@media all and (max-height:560px) and (min-width:480px) and (max-width:1599px){
     :root {
         --hero-min: 340px;
         --hero-pad-top: 84px;

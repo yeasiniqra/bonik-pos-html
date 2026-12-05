@@ -2414,7 +2414,7 @@ blockquote.ps-blockquote .copy-content span > a {
 
 
 /***===== banner slick slider JS =====***/
-/* hero fills the window on every device; the content is centred in the space below the floating header */
+/* hero fills the window on laptops, tablets and phones; the content is centred in the space below the floating header */
 :root {
    --hero-height: 100vh;
    --hero-min: 560px;
@@ -2423,6 +2423,10 @@ blockquote.ps-blockquote .copy-content span > a {
 }
 @supports (height: 100svh) {
    :root { --hero-height: 100svh; } /* mobile: the height with the browser bars showing, so nothing hides under them */
+}
+/* desktop monitors (1600px+): no window fit; the banner follows the artwork's own 2.5:1 shape instead */
+@media (min-width: 1600px) {
+   :root { --hero-height: clamp(640px, 40vw, 860px); }
 }
 .banner-overly-content{
    position: absolute;
@@ -2452,6 +2456,7 @@ blockquote.ps-blockquote .copy-content span > a {
    position: relative;
    height: var(--hero-height);
    min-height: var(--hero-min);
+   vertical-align: top; /* slick shows slides inline-block; this drops the 4px text-baseline gap under them */
 }
 
 .custom-slide .custom-slide-item::before {

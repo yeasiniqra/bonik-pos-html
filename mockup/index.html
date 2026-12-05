@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bonik POS · Website redesign mockup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="mockup.css" />
+  <style>
+    body { background: #eef2f7; }
+    .board-head { background: var(--navy-950); color: rgba(255,255,255,.75); padding: 56px 0 48px; }
+    .board-head h1 { color: #fff; font-size: clamp(32px, 4vw, 52px); margin-top: 18px; }
+    .board-head p { max-width: 760px; margin-top: 14px; font-size: 18px; }
+    .board-head .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .board { padding: 56px 0 80px; }
+    .panel { margin-top: 28px; padding: 32px; border-radius: var(--r-xl); background: #fff; box-shadow: var(--shadow-sm); }
+    .panel > h2 { font-size: 26px; }
+    .panel > p.desc { margin-top: 6px; color: var(--muted); }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+    .flow { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 22px; padding: 0; list-style: none; counter-reset: s; }
+    .flow li { position: relative; padding: 14px 14px 14px 50px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); font-size: 14.5px; color: var(--ink); font-weight: 600; counter-increment: s; }
+    .flow li::before { content: counter(s); position: absolute; left: 12px; top: 12px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: var(--blue-600); color: #fff; font-size: 13px; }
+    .flow li small { display: block; color: var(--muted); font-weight: 400; }
+    .flow li.new { background: #fff7e6; border-color: #fde3b0; }
+    .flow li.new::after { content: "NEW"; position: absolute; right: 10px; top: 10px; font-size: 10px; font-weight: 700; color: #b45309; letter-spacing: .06em; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 20px; }
+    .sw { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; }
+    .sw div { height: 72px; }
+    .sw p { padding: 10px 12px; font-size: 13px; color: var(--muted); }
+    .sw b { display: block; color: var(--ink); font-size: 14px; }
+    .type-row { display: grid; grid-template-columns: 140px 1fr; gap: 16px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .type-row span { font-size: 13px; color: var(--muted); }
+    .comp { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 18px; padding: 22px; border-radius: 16px; background: var(--surface); }
+    .comp.dark { background: var(--navy-900); }
+    .shot { margin-top: 20px; }
+    .shot h3 { display: flex; align-items: center; gap: 10px; font-size: 17px; }
+    .shot h3 small { font-weight: 500; color: var(--muted); font-size: 13px; }
+    .frame { margin-top: 12px; height: 760px; overflow: auto; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: var(--shadow-md); }
+    .frame img { width: 100%; }
+    .frame--phone { width: 100%; max-width: 410px; margin-inline: auto; border: 10px solid var(--navy-900); border-radius: 36px; }
+    .shots { display: grid; grid-template-columns: 1fr 410px; gap: 28px; align-items: start; }
+    .notes { display: grid; gap: 12px; margin-top: 18px; }
+    .notes li { display: flex; gap: 12px; padding: 14px 16px; border-radius: 12px; background: var(--surface); }
+    .notes li i { margin-top: 4px; color: var(--blue-600); }
+    .notes li.warn i { color: #d97706; }
+    .notes b { color: var(--ink); }
+    @media (max-width: 1023px) { .grid-2, .shots { grid-template-columns: 1fr; } .frame { height: 620px; } }
+    @media (max-width: 767px) { .panel { padding: 22px; } .type-row { grid-template-columns: 1fr; gap: 4px; } }
+  </style>
+</head>
+<body>
+
+  <header class="board-head">
+    <div class="container">
+      <span class="eyebrow eyebrow--dark"><i class="fas fa-pencil-ruler"></i> Design mockup · not the live site</span>
+      <h1>Bonik POS website redesign</h1>
+      <p>A new layout for the Home page and the Pharmacy POS page. All existing content is kept and reorganised, with a few new sections to build trust and drive demo requests. Each page is fully responsive across desktop, tablet and mobile.</p>
+      <div class="row">
+        <a class="btn btn--primary" href="home.html"><i class="fas fa-desktop"></i> Open Home mockup</a>
+        <a class="btn btn--ghost" href="pharmacy-pos.html"><i class="fas fa-prescription-bottle-alt"></i> Open Pharmacy POS mockup</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="board">
+    <div class="container">
+
+      <!-- Page structure -->
+      <section class="panel">
+        <h2>Home page structure</h2>
+        <p class="desc">Proof and products first, detail in the middle, reassurance and action at the end. New sections are highlighted.</p>
+        <ol class="flow">
+          <li class="new">Top bar<small>Email, phone, socials (restored)</small></li>
+          <li>Floating header<small>Nav + Get A Quote</small></li>
+          <li>Hero<small>Headline, 2 CTAs, 3 trust stats, product photo</small></li>
+          <li>Partner logos<small>Moved up as social proof</small></li>
+          <li>Industry editions<small>Featured Pharmacy + 9 cards (was hidden tabs)</small></li>
+          <li>About Bonik<small>Image collage, story, industries</small></li>
+          <li class="new">Stats band<small>Years, customers, tickets, countries</small></li>
+          <li>Key features<small>14 benefit tiles</small></li>
+          <li>All features<small>11 modules, all visible</small></li>
+          <li class="new">Get started + video<small>4 steps + intro video</small></li>
+          <li>Testimonials<small>All 3 visible at once</small></li>
+          <li>FAQ<small>8 questions + contact card</small></li>
+          <li>Copyright + CTA<small>CRS-26628 trust badge, demo CTA</small></li>
+          <li>Footer<small>Links, solutions, contact</small></li>
+          <li class="new">WhatsApp button<small>Floating chat</small></li>
+        </ol>
+
+        <h2 style="margin-top:36px">Pharmacy POS page structure</h2>
+        <ol class="flow">
+          <li>Hero<small>Breadcrumb, headline, 3 proof points, Buy + Demo</small></li>
+          <li>Our Milestones<small>Stats band</small></li>
+          <li>Transform your business<small>Image + intro</small></li>
+          <li>Key Features<small>6 tiles (copy suggested)</small></li>
+          <li>Key Features Details<small>Online, Stock, Reports</small></li>
+          <li>Why choose Bonik<small>Panel + 4 reasons</small></li>
+          <li>Solutions for every pharmacy<small>6 editions</small></li>
+          <li>Testimonials</li>
+          <li>FAQ</li>
+          <li>Demo CTA</li>
+          <li>Our Partners</li>
+          <li>Footer</li>
+        </ol>
+      </section>
+
+      <!-- Design system -->
+      <section class="panel">
+        <h2>Design system</h2>
+        <p class="desc">Built on the current brand: Space Grotesk, Bonik blues and a deep navy. One set of tokens drives every page.</p>
+        <div class="swatches">
+          <div class="sw"><div style="background:#06101f"></div><p><b>Navy 950</b>#06101F · hero, footer</p></div>
+          <div class="sw"><div style="background:#0a1a33"></div><p><b>Navy 900</b>#0A1A33 · dark sections</p></div>
+          <div class="sw"><div style="background:#004d80"></div><p><b>Blue 700</b>#004D80 · hover, depth</p></div>
+          <div class="sw"><div style="background:#0a6fc2"></div><p><b>Blue 600</b>#0A6FC2 · primary actions</p></div>
+          <div class="sw"><div style="background:#00a2e2"></div><p><b>Sky 400</b>#00A2E2 · accents, icons</p></div>
+          <div class="sw"><div style="background:#e3f3fb"></div><p><b>Sky 100</b>#E3F3FB · icon tiles, tags</p></div>
+          <div class="sw"><div style="background:#0f1b2d"></div><p><b>Ink</b>#0F1B2D · headings</p></div>
+          <div class="sw"><div style="background:#5b6575"></div><p><b>Muted</b>#5B6575 · body copy</p></div>
+          <div class="sw"><div style="background:#f5f8fc"></div><p><b>Surface</b>#F5F8FC · tinted sections</p></div>
+          <div class="sw"><div style="background:linear-gradient(135deg,#308eca,#004d80)"></div><p><b>Brand gradient</b>stats, CTA cards</p></div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <h3 style="font-size:18px">Typography · Space Grotesk</h3>
+            <div class="type-row"><span>Display · 64 / 700</span><b style="font-size:44px;color:#0f1b2d;line-height:1.05">Best POS Software</b></div>
+            <div class="type-row"><span>H2 · 44 / 700</span><b style="font-size:32px;color:#0f1b2d">Key Features</b></div>
+            <div class="type-row"><span>H3 · 20 / 700</span><b style="font-size:20px;color:#0f1b2d">Inventory Management</b></div>
+            <div class="type-row"><span>Lead · 18 / 400</span><span style="font-size:18px;color:#5b6575">Simplify sales, inventory and customers.</span></div>
+            <div class="type-row"><span>Body · 16 / 400</span><span style="font-size:16px;color:#3d4756">Manage your pharmacy from one screen.</span></div>
+            <div class="type-row"><span>Eyebrow · 13 / 600</span><span class="eyebrow" style="justify-self:start">Key features</span></div>
+          </div>
+          <div>
+            <h3 style="font-size:18px">Components</h3>
+            <div class="comp">
+              <a class="btn btn--primary" href="#">Request a Free Demo <i class="fas fa-arrow-right"></i></a>
+              <a class="btn btn--outline" href="#">See all features</a>
+              <a class="link-arrow" href="#">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="comp dark">
+              <a class="btn btn--light" href="#">Request for a Demo</a>
+              <a class="btn btn--ghost" href="#"><span class="play"><i class="fas fa-play"></i></span> Watch how it works</a>
+            </div>
+            <div class="comp" style="background:#fff;border:1px solid var(--line)">
+              <div class="tile" style="flex:1;min-width:200px"><i class="fas fa-robot"></i><h3>AI-Driven Efficiency</h3><p>Auto ordering, overstock &amp; slow product analysis.</p></div>
+              <div style="display:grid;gap:10px">
+                <span class="eyebrow">Eyebrow</span>
+                <span class="badge"><i class="fas fa-fire"></i> Most popular</span>
+                <span class="tags" style="margin:0"><span>Pharmacies</span></span>
+              </div>
+            </div>
+            <p style="margin-top:14px;font-size:14px;color:var(--muted)">Radius 10 / 14 / 20 / 28 px · cards lift 4px with a soft shadow on hover · 12-column, 1200px container · sections 64–104px apart.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Renders -->
+      <section class="panel">
+        <h2>Home page</h2>
+        <p class="desc">Scroll inside each frame. Desktop at 1440px, mobile at 390px. On mobile, long lists become swipeable card rows.</p>
+        <div class="shots">
+          <div class="shot"><h3><i class="fas fa-desktop"></i> Desktop <small>1440 × 10532</small></h3><div class="frame"><img src="renders/home-desktop.png" alt="Home page desktop mockup" /></div></div>
+          <div class="shot"><h3><i class="fas fa-mobile-alt"></i> Mobile <small>390 × 14306</small></h3><div class="frame frame--phone"><img src="renders/home-mobile.png" alt="Home page mobile mockup" /></div></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Pharmacy POS page</h2>
+        <p class="desc">The same system applied to a product page.</p>
+        <div class="shots">
+          <div class="shot"><h3><i class="fas fa-desktop"></i> Desktop <small>1440 × 7939</small></h3><div class="frame"><img src="renders/pharmacy-desktop.png" alt="Pharmacy POS page desktop mockup" /></div></div>
+          <div class="shot"><h3><i class="fas fa-mobile-alt"></i> Mobile <small>390 × 11870</small></h3><div class="frame frame--phone"><img src="renders/pharmacy-mobile.png" alt="Pharmacy POS page mobile mockup" /></div></div>
+        </div>
+      </section>
+
+      <!-- Notes -->
+      <section class="panel">
+        <h2>Content to confirm before build</h2>
+        <p class="desc">The mockup keeps your existing wording. These items need a decision from you.</p>
+        <ul class="notes">
+          <li class="warn"><i class="fas fa-exclamation-triangle"></i><span><b>Customer numbers disagree.</b> The site says 200+ businesses, 250+ satisfied customers, 700+ satisfied customers, 100+ active clients, 2,500+ and 3,000+ businesses; and both 10+ and 12+ years. Pick one set and use it everywhere.</span></li>
+          <li class="warn"><i class="fas fa-exclamation-triangle"></i><span><b>FAQ answers read like a payment processor's.</b> "Funds deposited within 2 business days", "PCI fees" and "payment service" don't describe POS software. Worth rewriting.</span></li>
+          <li class="warn"><i class="fas fa-exclamation-triangle"></i><span><b>Pharmacy Key Features were placeholder text.</b> Lorem Ipsum and "Photography / Branding / Launch" are replaced with suggested copy, marked in the mockup.</span></li>
+          <li class="warn"><i class="fas fa-exclamation-triangle"></i><span><b>Industry photos are missing.</b> t4–t10.webp and most overlay photos don't exist in the project, so those tabs show broken images on the live site today. The mockup uses icon cards; add one photo per industry when available.</span></li>
+          <li class="warn"><i class="fas fa-exclamation-triangle"></i><span><b>Footer phone looks like a placeholder</b> (+880 1234-567890). The mockup footer copies the live one, so it shows the same number; the header uses +88 01778-772327.</span></li>
+          <li><i class="fas fa-plus-circle"></i><span><b>New content added:</b> top bar note, hero trust stats and chips, "Get started in 4 steps", the help card in the FAQ, the custom-development card and the WhatsApp button. Edit the wording freely.</span></li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>
