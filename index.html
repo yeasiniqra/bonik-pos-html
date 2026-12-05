@@ -10,6 +10,9 @@
         <meta http-equiv="x-ua-compatible" content="ie=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+        <!-- Flag JS support before first paint (scroll-reveal hidden states only apply when JS runs) -->
+        <script>document.documentElement.classList.add('js');</script>
+
         <!-- Title & Description -->
         <title>Best POS Software in Bangladesh - BONIK POS</title>
         <meta name="description" content="BONIK POS is the best POS software in Bangladesh for retail, restaurant, and pharmacy businesses. Manage billing, inventory, sales, and stock with ease." />
@@ -711,7 +714,7 @@
                 <div class="container">
                     <!-- Section Heading -->
                     <div class="section-title title-center">
-                    <h2>Key Features of BONIK POS Software</h2>
+                    <h2>Explore All BONIK POS Features</h2>
                     <p>Discover how BONIK POS empowers businesses to manage sales, inventory, accounting, HR, and customer relationships with efficiency and ease.</p>
                     </div>
 
@@ -862,11 +865,11 @@
                     </div>
 
                     <!-- Summary -->
-                    <div class="features__summary">
+                    <!-- <div class="features__summary">
                     <p>
                         With these powerful features, BONIK POS goes beyond just handling transactions. It strengthens business operations, secures your data, and boosts customer engagement with advanced technology.
                     </p>
-                    </div>
+                    </div> -->
                 </div>
               </section>
 
@@ -874,230 +877,88 @@
             <!--===========================================
                    start key features area
             =============================================-->
-            <section class="key__features_area section-padding">
+            <section class="key-core" id="key-features" aria-labelledby="key-features-title">
                 <div class="container">
-                    <div class="key__features_parent">
-                        <div class="key__features_box">
-                            <!-- <img src="assets/images/feture1.jpg" alt=""> -->
-                            <!-- <img src="assets/images/feture2.png" alt=""> -->
-                            <div class="infographic">
-                                <img src="assets/images/feture1.jpg" alt="" />
+                    <header class="key-core__head" data-reveal>
+                        <p class="key-core__eyebrow">Key features</p>
+                        <h2 id="key-features-title" class="key-core__title">Key Features of Bonik POS Software</h2>
+                        <p class="key-core__lead">Everything a pharmacy or shop in Bangladesh needs to sell faster, control stock and grow, in one easy system.</p>
+                    </header>
 
-                                <!-- Box 1 -->
-                                <div class="box b1">
-                                    <div class="box__inner row_reverse">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/ai-assistant.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>AI-Driven Efficiency</h4>
-                                            Auto ordering, overstock & slow product analysis.
-                                        </div>
-                                    </div>
-                                </div>
+                    <div class="core" data-inview>
+                        <picture>
+                            <!-- circuit artwork: only downloaded on screens wide enough for the diagram (≥1280px) -->
+                            <source media="(min-width: 1280px)" type="image/webp" srcset="assets/images/core/features-circuit-920.webp 920w, assets/images/core/features-circuit-1706.webp 1706w" sizes="(min-width: 1440px) 901px, calc(66.4vw - 32px)">
+                            <source media="(min-width: 1280px)" type="image/png" srcset="assets/images/core/features-circuit-920.png">
+                            <img class="core__backdrop" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1706" height="482" alt="" loading="lazy" decoding="async" data-reveal="fade">
+                        </picture>
+                        <p class="core__hub" data-reveal="fade">Bonik POS<br>Software</p>
 
-                                <!-- Box 2 -->
-                                <div class="box b2">
-                                    <div class="box__inner row_reverse">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/cost-effectiveness.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Cost-Effective</h4>
-                                            Reduce investment costs by up to 40%.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 3 -->
-                                <div class="box b3">
-                                    <div class="box__inner row_reverse">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/desktop-workspace.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>User-Friendly</h4>
-                                            Simple, easy-to-use design for everyone.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 4 -->
-                                <div class="box b4">
-                                    <div class="box__inner row_reverse">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/security.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Advanced Security</h4>
-                                            Robust protection with real-time data backup.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 5 -->
-                                <div class="box b5">
-                                    <div class="box__inner row_reverse">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/performance.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Reliable Performance</h4>
-                                            Works seamlessly both online & offline.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 6 -->
-                                <div class="box b6">
-                                    <div class="box__inner row_reverse">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/scalability.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Scalable Solutions</h4>
-                                            Expands with your growing business needs.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 7 -->
-                                <div class="box b7">
-                                    <div class="box__inner row_reverse">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/industry.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Industry Versatility</h4>
-                                            Suitable for pharmacies, shops, restaurants & more.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 8 -->
-                                <div class="box b8">
-                                    <div class="box__inner">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/trust.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Trusted Expertise</h4>
-                                            12+ years in the industry with 700+ satisfied customers.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 9 -->
-                                <div class="box b9">
-                                    <div class="box__inner">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/support.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Superior Support</h4>
-                                            24/7 customer service & quick response.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 10 -->
-                                <div class="box b10">
-                                    <div class="box__inner">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/warehouse.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Multi-Branch & Warehouse</h4>
-                                            Manage multiple branches & transfer products easily.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 11 -->
-                                <div class="box b11">
-                                    <div class="box__inner">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/inventory.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Inventory Optimization</h4>
-                                            Avoid stockouts and overstock with AI-driven alerts.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 12 -->
-                                <div class="box b12">
-                                    <div class="box__inner">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/bill.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Faster Billing & Checkout</h4>
-                                            Speed up sales with optimized POS workflows.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 13 -->
-                                <div class="box b13">
-                                    <div class="box__inner">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/backup.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>Backup & Anywhere Access</h4>
-                                            Access business data securely from any location.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Box 14 -->
-                                <div class="box b14">
-                                    <div class="box__inner">
-                                        <div class="icon__boxs">
-                                            <div class="icon__boxs_img">
-                                                <img src="assets/images/featuresIcon/insights.gif" alt="" />
-                                            </div>
-                                        </div>
-                                        <div class="box__contents">
-                                            <h4>In-Depth Insights</h4>
-                                            Smart reports & AI-driven analytics for better decisions.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="box b15">
-                                    <h5>Bonik Pos Software</h5>
-                                </div>
-                            </div>
-                        </div>
+                        <ul class="core__list" data-reveal-stagger="70" data-reveal-cols="14">
+                            <!-- left side (positions measured from the reference artwork: ring centre, % of a 1357×409 frame) -->
+                            <li class="core__item core__item--l" style="--x:17.789%;--y:25.892%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-ai" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="ci-ai__bob"><path d="M16 4.5V8"/><circle class="ci-ai__led fC n" cx="16" cy="3.6" r="1.9"/><path d="M6 13.5v4M26 13.5v4"/><rect class="fL" x="7.5" y="8" width="17" height="13" rx="3.2"/><rect class="fN n" x="10.5" y="11" width="11" height="6.5" rx="1.8"/><circle class="ci-ai__eye fC n" cx="13.6" cy="14.25" r="1.35"/><circle class="ci-ai__eye fC n" cx="18.4" cy="14.25" r="1.35"/></g><rect class="fB" x="10" y="22.5" width="12" height="7" rx="2"/><path class="sW" d="M13.5 26h5"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">AI-Driven Efficiency</h3><p class="core__text">Auto ordering, overstock &amp; <br class="core__br">slow product analysis.</p></div>
+                            </li>
+                            <li class="core__item core__item--l" style="--x:36.205%;--y:17.628%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-cost" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle class="ci-cost__gear" cx="16" cy="17" r="11" stroke-width="3.2" stroke-dasharray="3.2 2.56"/><circle class="fL" cx="16" cy="17" r="8.2"/><g class="ci-cost__coin"><circle class="fO" cx="16" cy="17" r="5.4"/><path d="M17.9 15.2c-.4-.7-1.1-1-1.9-1-1.1 0-1.9.6-1.9 1.4s.8 1.1 1.9 1.4 1.9.6 1.9 1.4-.8 1.4-1.9 1.4c-.8 0-1.5-.3-1.9-1M16 12.9v1.3M16 19.9v1.3" stroke-width="1.3"/></g><path class="ci-cost__arrow sB" d="M27.5 1.5v5.5M25.3 4.8l2.2 2.2 2.2-2.2" stroke-width="1.8"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">Cost-Effective</h3><p class="core__text">Reduce investment <br class="core__br">costs by up to 40%.</p></div>
+                            </li>
+                            <li class="core__item core__item--l" style="--x:31.651%;--y:38.044%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-user" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="fL" x="3.5" y="5" width="25" height="17" rx="2.2"/><path d="M12.5 27h7M16 22v5"/><rect class="fB n" x="6.5" y="8" width="8" height="5" rx="1"/><path class="sB" d="M6.5 16.5h8M6.5 19h5" stroke-width="1.3"/><circle class="ci-user__ripple sB" cx="21" cy="12" r="3.2" stroke-width="1.2"/><path class="ci-user__cursor fN" d="M21 12v7.2l1.9-1.8 1.4 3 1.5-.7-1.4-3 2.6-.1z" stroke="#fff" stroke-width=".8"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">User-Friendly</h3><p class="core__text">Simple, easy-to-use <br class="core__br">design for everyone.</p></div>
+                            </li>
+                            <li class="core__item core__item--l" style="--x:14.901%;--y:50.758%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-sec" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><clipPath id="ci-shield-clip"><path d="M16 3.5 26 7v8.2c0 6.3-4.3 11-10 13.3C10.3 26.2 6 21.5 6 15.2V7z"/></clipPath></defs><path class="fL n" d="M16 3.5 26 7v8.2c0 6.3-4.3 11-10 13.3C10.3 26.2 6 21.5 6 15.2V7z"/><path class="fC n" d="M16 3.5 26 7v8.2c0 6.3-4.3 11-10 13.3z" opacity=".35"/><g clip-path="url(#ci-shield-clip)"><rect class="ci-sec__scan fC n" x="4" y="2" width="24" height="3.2" opacity=".75"/></g><path class="ci-sec__check sB" d="m11.5 16 3 3 6-6.5" stroke-width="2"/><path d="M16 3.5 26 7v8.2c0 6.3-4.3 11-10 13.3C10.3 26.2 6 21.5 6 15.2V7z"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">Advanced Security</h3><p class="core__text">Robust protection with <br class="core__br">real-time data backup.</p></div>
+                            </li>
+                            <li class="core__item core__item--l" style="--x:24.119%;--y:67.555%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-perf" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 4v24h24"/><rect class="ci-bar fL" x="7.5" y="20" width="3.6" height="6"/><rect class="ci-bar ci-bar--2 fB" x="12.9" y="17" width="3.6" height="9"/><rect class="ci-bar ci-bar--3 fL" x="18.3" y="14" width="3.6" height="12"/><rect class="ci-bar ci-bar--4 fB" x="23.7" y="11" width="3.6" height="15"/><path class="ci-perf__trend sB" d="M7 14 12.5 9.5l4 2.5L24.5 4.5M21 4.5h3.5V8" stroke-width="1.8"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">Reliable Performance</h3><p class="core__text">Works seamlessly both <br class="core__br">online &amp; offline.</p></div>
+                            </li>
+                            <li class="core__item core__item--l" style="--x:16.986%;--y:85.795%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-scale" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="ci-scale__back fL" x="10" y="4" width="18" height="18" rx="2"/><rect class="fW" x="4" y="10" width="18" height="18" rx="2"/><rect class="ci-scale__inner fC n" x="7.5" y="13.5" width="11" height="11" rx="1" opacity=".6"/><path class="sB" d="M23.5 7.5h3v3M26.5 7.5l-3.5 3.5" stroke-width="1.4"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">Scalable Solutions</h3><p class="core__text">Expands with your growing <br class="core__br">business needs.</p></div>
+                            </li>
+                            <li class="core__item core__item--l core__item--tilt-up" style="--x:39.285%;--y:80.807%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-ind" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="ci-ind__ring"><circle cx="16" cy="16" r="12" stroke="#ec4c8b" stroke-width="2.6" stroke-dasharray="18 57.4"/><circle cx="16" cy="16" r="12" stroke="#f7b32b" stroke-width="2.6" stroke-dasharray="18 57.4" stroke-dashoffset="-25.13"/><circle cx="16" cy="16" r="12" stroke="#1e88e5" stroke-width="2.6" stroke-dasharray="18 57.4" stroke-dashoffset="-50.27"/></g><g class="ci-ind__bars"><rect class="fB" x="10.5" y="15" width="3" height="6" rx=".5" stroke-width="1.2"/><rect class="fC" x="14.5" y="11.5" width="3" height="9.5" rx=".5" stroke-width="1.2"/><rect class="fL" x="18.5" y="16.5" width="3" height="4.5" rx=".5" stroke-width="1.2"/><path d="M9.5 21.5h13" stroke-width="1.3"/></g></svg></span>
+                                <div class="core__body"><h3 class="core__title">Industry Versatility</h3><p class="core__text">Suitable for pharmacies, <br class="core__br">shops, restaurants &amp; more.</p></div>
+                            </li>
+                            <!-- right side -->
+                            <li class="core__item core__item--r" style="--x:63.427%;--y:17.628%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-trust" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle class="fL n" cx="16" cy="17" r="11"/><g transform="translate(4 5)"><g class="ci-trust__hands"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></g></g><path class="ci-trust__spark fO n" d="m27 1.5.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9z"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">Trusted Expertise</h3><p class="core__text">12+ years in the industry with <br class="core__br">700+ satisfied customers.</p></div>
+                            </li>
+                            <li class="core__item core__item--r" style="--x:81.901%;--y:24.670%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-inv" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="fL" x="5.5" y="5" width="18" height="23.5" rx="2"/><rect class="fB" x="10.5" y="3" width="8" height="4.4" rx="1.2"/><rect class="fW" x="8.5" y="11" width="3.6" height="3.6" rx=".8" stroke-width="1.2"/><rect class="fW" x="8.5" y="16.5" width="3.6" height="3.6" rx=".8" stroke-width="1.2"/><rect class="fW" x="8.5" y="22" width="3.6" height="3.6" rx=".8" stroke-width="1.2"/><path class="ci-tick sB" d="m9.2 12.9 1.1 1.1 2.1-2.3" stroke-width="1.4"/><path class="ci-tick ci-tick--2 sB" d="m9.2 18.4 1.1 1.1 2.1-2.3" stroke-width="1.4"/><path class="ci-tick ci-tick--3 sB" d="m9.2 23.9 1.1 1.1 2.1-2.3" stroke-width="1.4"/><path d="M14.5 12.8h6M14.5 18.3h6M14.5 23.8h3.5" stroke-width="1.4"/><g class="ci-inv__gear"><circle cx="25" cy="25" r="4.2" stroke-width="2.2" stroke-dasharray="2.2 1.75"/><circle class="fW" cx="25" cy="25" r="2.4" stroke-width="1.3"/></g></svg></span>
+                                <div class="core__body"><h3 class="core__title">Inventory Optimization</h3><p class="core__text">Avoid stockouts and overstock <br class="core__br">with AI-driven alerts.</p></div>
+                            </li>
+                            <li class="core__item core__item--r" style="--x:67.531%;--y:41.222%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-sup" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle class="fL" cx="13.5" cy="13" r="5.5"/><path class="fB" d="M4 28.5c0-5.2 4.3-8.5 9.5-8.5s9.5 3.3 9.5 8.5z"/><path d="M7 14v-1.5a6.5 6.5 0 0 1 13 0V14"/><rect class="fN n" x="5.7" y="12.5" width="2.6" height="4.4" rx="1.2"/><rect class="fN n" x="18.7" y="12.5" width="2.6" height="4.4" rx="1.2"/><path d="M20 17c0 1.8-1.4 2.8-3.2 2.8h-1.3" stroke-width="1.4"/><path class="fW" d="M22.5 2.5h7a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-3.8l-2.4 2v-2h-.8A1.5 1.5 0 0 1 21 8V4a1.5 1.5 0 0 1 1.5-1.5z" stroke-width="1.3"/><circle class="ci-dot fB n" cx="23.9" cy="6" r=".95"/><circle class="ci-dot ci-dot--2 fB n" cx="26" cy="6" r=".95"/><circle class="ci-dot ci-dot--3 fB n" cx="28.1" cy="6" r=".95"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">Superior Support</h3><p class="core__text">24/7 customer service <br class="core__br">&amp; quick response.</p></div>
+                            </li>
+                            <li class="core__item core__item--r" style="--x:84.510%;--y:51.247%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-ins" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle class="ci-ins__glow fO n" cx="16" cy="14.5" r="8"/><path class="ci-ray sB" d="M16 1.5V4"/><path class="ci-ray ci-ray--2 sB" d="m6.3 5.3 1.8 1.8M25.7 5.3l-1.8 1.8"/><path class="ci-ray ci-ray--3 sB" d="M2.5 14.5H5M29.5 14.5H27"/><path class="fO" d="M16 6.5a8 8 0 0 0-4.7 14.5c.7.6 1.2 1.5 1.2 2.5h7c0-1 .5-1.9 1.2-2.5A8 8 0 0 0 16 6.5z"/><path d="M13 26.5h6M14 29.5h4M14.2 18.5l1.8-3 1.8 3" stroke-width="1.4"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">In-Depth Insights</h3><p class="core__text">Smart reports &amp; AI-driven <br class="core__br">analytics for better decisions</p></div>
+                            </li>
+                            <li class="core__item core__item--r" style="--x:75.505%;--y:68.851%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-multi" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="fL" d="M2.5 28.5V14l7-4.5 7 4.5v14.5z"/><path d="M6 28.5v-7h7v7M6 24.5h7" stroke-width="1.3"/><rect class="fB" x="19" y="15" width="10.5" height="13.5" rx="1"/><path class="sW" d="M21.5 19h2M25.5 19h2M21.5 23h2M25.5 23h2" stroke-width="1.3"/><g class="ci-multi__box"><rect class="fO" x="13" y="2.5" width="6" height="5.5" rx=".8" stroke-width="1.2"/><path d="M13 4.7h6M16 2.5v2.2" stroke-width="1"/></g></svg></span>
+                                <div class="core__body"><h3 class="core__title">Multi-Branch &amp; Warehouse</h3><p class="core__text">Manage multiple branches <br class="core__br">&amp; transfer products easily.</p></div>
+                            </li>
+                            <li class="core__item core__item--r core__item--tilt-down" style="--x:59.897%;--y:80.685%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-backup" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="fL" d="M23.5 25.5H9a6 6 0 1 1 1.2-11.9A8 8 0 0 1 25.6 15.5a5 5 0 0 1-2.1 10z"/><g class="ci-backup__arrow"><path class="sB" d="M16 23.5v-8M12.6 18.7l3.4-3.4 3.4 3.4" stroke-width="2"/></g></svg></span>
+                                <div class="core__body"><h3 class="core__title">Backup &amp; Anywhere Access</h3><p class="core__text">Access business data securely <br class="core__br">from any location.</p></div>
+                            </li>
+                            <li class="core__item core__item--r" style="--x:82.041%;--y:89.707%" data-reveal="zoom">
+                                <span class="core__icon"><svg class="ci ci-bill" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><clipPath id="ci-bill-clip"><rect x="0" y="5.5" width="32" height="27"/></clipPath></defs><g clip-path="url(#ci-bill-clip)"><g class="ci-bill__paper"><path class="fW" d="M8 5h16v22.5l-2.7-1.8-2.6 1.8-2.7-1.8-2.7 1.8-2.6-1.8L8 27.5z"/><circle class="fO" cx="16" cy="11.5" r="2.6" stroke-width="1.2"/><path d="M11 16.5h10M11 19.5h10M11 22.5h6" stroke-width="1.3"/></g></g><rect class="fB" x="5" y="3" width="22" height="4.6" rx="1.8"/><path class="sW" d="M8.5 5.3h15" stroke-width="1.2"/></svg></span>
+                                <div class="core__body"><h3 class="core__title">Faster Billing &amp; Checkout</h3><p class="core__text">Speed up sales with <br class="core__br">optimized POS workflows.</p></div>
+                            </li>
+                        </ul>
                     </div>
+
+                    <p class="key-core__foot">
+                        <a class="key-core__link" href="#bonik-pos-features">See all Bonik POS features <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                    </p>
                 </div>
             </section>
 
@@ -1538,76 +1399,118 @@
                 Start footer area
          =============================================-->
         <footer class="footer">
-            <div class="container">
-                <div class="footer-container">
-                    <!-- Company Info -->
-                    <div class="footer-col">
-                        <h3>Bonik POS Software</h3>
-                        <p>
-                            Bonik POS is the leading Point of Sale software in Bangladesh, designed for businesses of all sizes. Manage sales, inventory, and customer experience with ease.
-                        </p>
-                    </div>
+            <!-- Layered top wave -->
+            <svg class="footer__wave" viewBox="0 296 1855 144" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <defs>
+                    <linearGradient id="fw-left" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1080" y2="0"><stop offset="0" stop-color="#016fca"/><stop offset="13.9%" stop-color="#0068c6"/><stop offset="23.1%" stop-color="#005ab8"/><stop offset="28.7%" stop-color="#0152ac"/><stop offset="31.9%" stop-color="#014faa"/><stop offset="40%" stop-color="#0272d0"/><stop offset="49.1%" stop-color="#016fcc"/><stop offset="57.4%" stop-color="#027ad1"/><stop offset="64.8%" stop-color="#038ada"/><stop offset="71.3%" stop-color="#0293df"/><stop offset="76.9%" stop-color="#01a0ea"/><stop offset="81.5%" stop-color="#09b1f4"/><stop offset="86.1%" stop-color="#08b8f6"/><stop offset="100%" stop-color="#08b8f6"/></linearGradient>
+                    <linearGradient id="fw-right" gradientUnits="userSpaceOnUse" x1="1150" y1="0" x2="1855" y2="0"><stop offset="0" stop-color="#0a6fd0"/><stop offset="45.4%" stop-color="#129fe3"/><stop offset="52.5%" stop-color="#0e94d8"/><stop offset="59.3%" stop-color="#0177cd"/><stop offset="66.7%" stop-color="#017fd1"/><stop offset="72.9%" stop-color="#0189d9"/><stop offset="84.3%" stop-color="#0393e3"/><stop offset="93.3%" stop-color="#06a8f0"/><stop offset="100%" stop-color="#1fb2f5"/></linearGradient>
+                    <linearGradient id="fw-hump" gradientUnits="userSpaceOnUse" x1="0" y1="325" x2="0" y2="440"><stop offset="0" stop-color="#00356c"/><stop offset="17.4%" stop-color="#003166"/><stop offset="43.5%" stop-color="#012d5f"/><stop offset="69.6%" stop-color="#012b5a"/><stop offset="100%" stop-color="#01274f"/></linearGradient>
+                    <radialGradient id="fw-glow" gradientUnits="userSpaceOnUse" cx="1855" cy="420" r="620" gradientTransform="translate(0 420) scale(1 .4194) translate(0 -420)"><stop offset="0" stop-color="#013668"/><stop offset="1" stop-color="#013668" stop-opacity="0"/></radialGradient>
+                    <linearGradient id="fw-fade" gradientUnits="userSpaceOnUse" x1="1150" y1="0" x2="1300" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+                    <mask id="fw-navy-mask" maskUnits="userSpaceOnUse" x="0" y="296" width="1855" height="170"><rect x="0" y="296" width="1855" height="170" fill="url(#fw-fade)"/></mask>
+                    <linearGradient id="fw-navy" gradientUnits="userSpaceOnUse" x1="0" y1="345" x2="0" y2="440"><stop offset="0" stop-color="#002a57"/><stop offset="100%" stop-color="#012651"/></linearGradient>
+                </defs>
+                <path fill="#c6e4fd" d="M0 327C9.7 325.8 38.7 321.8 58 320C77.3 318.2 96.7 317 116 316C135.3 315 154.7 313.5 174 314C193.3 314.5 212.7 316.7 232 319C251.3 321.3 270.7 324.3 290 328C309.3 331.7 328.7 337.8 348 341C367.3 344.2 386.7 346.2 406 347C425.3 347.8 444.7 346.8 464 346C483.3 345.2 502.7 343.5 522 342C541.3 340.5 560.7 338.5 580 337C599.3 335.5 618.7 334 638 333C657.3 332 676.7 331.2 696 331C715.3 330.8 734.7 331.2 754 332C773.3 332.8 792.7 334.2 812 336C831.3 337.8 850.7 340.5 870 343C889.3 345.5 908.7 348.8 928 351C947.3 353.2 966.7 355.5 986 356C1005.3 356.5 1024.7 354.8 1044 354C1063.3 353.2 1082.7 352.7 1102 351C1121.3 349.3 1140.7 346.8 1160 344C1179.3 341.2 1198.7 336.5 1218 334C1237.3 331.5 1256.7 330.5 1276 329C1295.3 327.5 1314.7 325.8 1334 325C1353.3 324.2 1372.7 324 1392 324C1411.3 324 1430.7 325.8 1450 325C1469.3 324.2 1488.7 321.2 1508 319C1527.3 316.8 1546.7 313.8 1566 312C1585.3 310.2 1604.7 308.7 1624 308C1643.3 307.3 1662.7 307 1682 308C1701.3 309 1720.7 311.5 1740 314C1759.3 316.5 1778.8 320.2 1798 323C1817.2 325.8 1845.5 329.7 1855 331L1855 440L0 440Z"/>
+                <path fill="url(#fw-right)" d="M1150 382C1171.7 379.7 1241.7 373.3 1280 368C1318.3 362.7 1353.3 355.3 1380 350C1406.7 344.7 1424.7 340 1440 336C1455.3 332 1461.3 328.7 1472 326C1482.7 323.3 1493.3 321.7 1504 320C1514.7 318.3 1525.3 317.2 1536 316C1546.7 314.8 1557.3 314 1568 313C1578.7 312 1589.3 310.8 1600 310C1610.7 309.2 1621.3 308.3 1632 308C1642.7 307.7 1653.3 307.7 1664 308C1674.7 308.3 1685.3 309.2 1696 310C1706.7 310.8 1717.3 311.7 1728 313C1738.7 314.3 1749.3 316 1760 318C1770.7 320 1781.3 322.3 1792 325C1802.7 327.7 1813.5 330.8 1824 334C1834.5 337.2 1849.8 342.3 1855 344L1855 440L1150 440Z"/>
+                <path fill="url(#fw-left)" d="M0 347C2.7 345.8 10.7 342 16 340C21.3 338 26.7 336.7 32 335C37.3 333.3 42.7 331.5 48 330C53.3 328.5 58.7 327.2 64 326C69.3 324.8 74.7 324 80 323C85.3 322 90.7 320.8 96 320C101.3 319.2 106.7 318.7 112 318C117.3 317.3 121.7 316.5 128 316C134.3 315.5 141.3 315.2 150 315C158.7 314.8 170.3 314.7 180 315C189.7 315.3 198 316 208 317C218 318 229.3 319.3 240 321C250.7 322.7 261.3 325 272 327C282.7 329 293.3 331 304 333C314.7 335 325 337 336 339C347 341 359.3 343.3 370 345C380.7 346.7 389.7 348.2 400 349C410.3 349.8 421.3 350.2 432 350C442.7 349.8 453.3 348.8 464 348C474.7 347.2 485.3 346 496 345C506.7 344 517.3 343 528 342C538.7 341 549.3 340 560 339C570.7 338 581.3 336.8 592 336C602.7 335.2 613.3 334.5 624 334C634.7 333.5 643.3 333.3 656 333C668.7 332.7 684 332.2 700 332C716 331.8 738 331.7 752 332C766 332.3 773.3 333.2 784 334C794.7 334.8 805.3 336 816 337C826.7 338 837.3 338.7 848 340C858.7 341.3 869.3 343.5 880 345C890.7 346.5 901.3 347.5 912 349C922.7 350.5 932.7 351.8 944 354C955.3 356.2 967.3 359 980 362C992.7 365 1003.3 367.7 1020 372C1036.7 376.3 1070 385.3 1080 388L1080 440L0 440Z"/>
+                <path fill="#00326a" d="M0 366C5 363.8 20 356.7 30 353C40 349.3 50 346.7 60 344C70 341.3 80.8 338.8 90 337C99.2 335.2 105 334 115 333C125 332 135.8 331.3 150 331C164.2 330.7 183.3 330 200 331C216.7 332 233.3 334.8 250 337C266.7 339.2 283.3 342 300 344C316.7 346 335.8 347.8 350 349C364.2 350.2 373.3 349.7 385 351C396.7 352.3 414.2 356 420 357L420 440L0 440Z"/>
+                <path fill="url(#fw-hump)" d="M1150 368C1158.3 367.5 1186.3 366 1200 365C1213.7 364 1221.3 363.2 1232 362C1242.7 360.8 1256 359.2 1264 358C1272 356.8 1272 356.5 1280 355C1288 353.5 1301.3 351 1312 349C1322.7 347 1333.3 344.8 1344 343C1354.7 341.2 1365.3 339.7 1376 338C1386.7 336.3 1397.3 334.5 1408 333C1418.7 331.5 1431 330 1440 329C1449 328 1453.7 327.2 1462 327C1470.3 326.8 1480.3 327.5 1490 328C1499.7 328.5 1509.7 329.2 1520 330C1530.3 330.8 1541.3 331.7 1552 333C1562.7 334.3 1576 336.7 1584 338C1592 339.3 1594.7 339.8 1600 341C1605.3 342.2 1610.7 343.7 1616 345C1621.3 346.3 1626.7 347.7 1632 349C1637.3 350.3 1642.7 351.3 1648 353C1653.3 354.7 1658.7 357.2 1664 359C1669.3 360.8 1674.7 362.2 1680 364C1685.3 365.8 1690.7 368 1696 370C1701.3 372 1706.7 373.8 1712 376C1717.3 378.2 1722.7 380.8 1728 383C1733.3 385.2 1738.7 387 1744 389C1749.3 391 1754.7 393.2 1760 395C1765.3 396.8 1770.7 398.3 1776 400C1781.3 401.7 1786.7 403.5 1792 405C1797.3 406.5 1802.7 407.7 1808 409C1813.3 410.3 1818.7 412 1824 413C1829.3 414 1834.8 414.3 1840 415C1845.2 415.7 1852.5 416.7 1855 417L1855 460L1150 460Z"/>
+                <path fill="url(#fw-glow)" d="M1150 368C1158.3 367.5 1186.3 366 1200 365C1213.7 364 1221.3 363.2 1232 362C1242.7 360.8 1256 359.2 1264 358C1272 356.8 1272 356.5 1280 355C1288 353.5 1301.3 351 1312 349C1322.7 347 1333.3 344.8 1344 343C1354.7 341.2 1365.3 339.7 1376 338C1386.7 336.3 1397.3 334.5 1408 333C1418.7 331.5 1431 330 1440 329C1449 328 1453.7 327.2 1462 327C1470.3 326.8 1480.3 327.5 1490 328C1499.7 328.5 1509.7 329.2 1520 330C1530.3 330.8 1541.3 331.7 1552 333C1562.7 334.3 1576 336.7 1584 338C1592 339.3 1594.7 339.8 1600 341C1605.3 342.2 1610.7 343.7 1616 345C1621.3 346.3 1626.7 347.7 1632 349C1637.3 350.3 1642.7 351.3 1648 353C1653.3 354.7 1658.7 357.2 1664 359C1669.3 360.8 1674.7 362.2 1680 364C1685.3 365.8 1690.7 368 1696 370C1701.3 372 1706.7 373.8 1712 376C1717.3 378.2 1722.7 380.8 1728 383C1733.3 385.2 1738.7 387 1744 389C1749.3 391 1754.7 393.2 1760 395C1765.3 396.8 1770.7 398.3 1776 400C1781.3 401.7 1786.7 403.5 1792 405C1797.3 406.5 1802.7 407.7 1808 409C1813.3 410.3 1818.7 412 1824 413C1829.3 414 1834.8 414.3 1840 415C1845.2 415.7 1852.5 416.7 1855 417L1855 460L1150 460Z"/>
+                <path fill="url(#fw-navy)" mask="url(#fw-navy-mask)" d="M0 398C2.7 397.2 10.7 394.8 16 393C21.3 391.2 26.7 388.8 32 387C37.3 385.2 42.7 383.5 48 382C53.3 380.5 58.7 379.3 64 378C69.3 376.7 74.7 375.3 80 374C85.3 372.7 90.7 371.2 96 370C101.3 368.8 106.7 368 112 367C117.3 366 122.7 365 128 364C133.3 363 138.7 362 144 361C149.3 360 154.7 358.8 160 358C165.3 357.2 170.7 356.5 176 356C181.3 355.5 186.7 355.5 192 355C197.3 354.5 202.7 353.5 208 353C213.3 352.5 216 352.5 224 352C232 351.5 245.3 350.5 256 350C266.7 349.5 274.7 349.3 288 349C301.3 348.7 325.3 347.8 336 348C346.7 348.2 344 349.3 352 350C360 350.7 373.3 351.3 384 352C394.7 352.7 405.3 352.8 416 354C426.7 355.2 437.3 357.7 448 359C458.7 360.3 469.3 361.2 480 362C490.7 362.8 501.3 363.5 512 364C522.7 364.5 528 364.8 544 365C560 365.2 592 365.2 608 365C624 364.8 629.3 364.5 640 364C650.7 363.5 661.3 362.5 672 362C682.7 361.5 693.3 361.5 704 361C714.7 360.5 725.3 359.5 736 359C746.7 358.5 757.3 358.5 768 358C778.7 357.5 789.3 356.5 800 356C810.7 355.5 816 355.2 832 355C848 354.8 877.3 355 896 355C914.7 355 930.7 354.7 944 355C957.3 355.3 965.3 356.3 976 357C986.7 357.7 997.3 358.3 1008 359C1018.7 359.7 1029.3 360.3 1040 361C1050.7 361.7 1061.3 362.3 1072 363C1082.7 363.7 1093.3 364.3 1104 365C1114.7 365.7 1125.3 366.7 1136 367C1146.7 367.3 1157.3 367.3 1168 367C1178.7 366.7 1189.3 365.7 1200 365C1210.7 364.3 1220.3 361.3 1232 363C1243.7 364.7 1257 370.2 1270 375C1283 379.8 1295 388.8 1310 392C1325 395.2 1341.7 393 1360 394C1378.3 395 1400 396.5 1420 398C1440 399.5 1461.7 401.3 1480 403C1498.3 404.7 1516.7 405.5 1530 408C1543.3 410.5 1550 413.3 1560 418C1570 422.7 1580 429.3 1590 436C1600 442.7 1615 454.3 1620 458L1620 460L0 460Z"/>
+            </svg>
 
-                    <!-- Quick Links -->
-                    <div class="footer-col">
-                        <h4>Quick Links</h4>
-                        <nav aria-label="Quick Links">
-                            <ul>
-                                <li>
-                                    <a href="/" aria-label="Go to Home Page"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Home</a>
-                                </li>
-                                <li>
-                                    <a href="/products" aria-label="View Our Products"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Our Products</a>
-                                </li>
-                                <li>
-                                    <a href="/solutions" aria-label="Explore Solutions"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Solutions</a>
-                                </li>
-                                <li>
-                                    <a href="/pricing" aria-label="View Pricing Details"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Pricing</a>
-                                </li>
-                                <li>
-                                    <a href="/contact" aria-label="Contact Us"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Contact Us</a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
+            <div class="footer__main">
+                <!-- Corner wave -->
+                <svg class="footer__corner" viewBox="1640 649 215 103" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <defs><linearGradient id="fw-corner" gradientUnits="userSpaceOnUse" x1="1855" y1="649" x2="1688" y2="770"><stop offset="0" stop-color="#02376d"/><stop offset="100%" stop-color="#015494"/></linearGradient></defs>
+                    <path fill="url(#fw-corner)" d="M1640 751C1641.7 750.3 1644.2 749.3 1650 747C1655.8 744.7 1666.7 740.5 1675 737C1683.3 733.5 1691.7 730.2 1700 726C1708.3 721.8 1716.7 716.8 1725 712C1733.3 707.2 1741.7 702.2 1750 697C1758.3 691.8 1766.7 686 1775 681C1783.3 676 1791.7 671 1800 667C1808.3 663 1815.8 660.2 1825 657C1834.2 653.8 1850 649.5 1855 648L1855 752Z"/>
+                </svg>
 
-                    <!-- Solutions -->
-                    <div class="footer-col">
-                        <h4>Solutions</h4>
-                        <nav aria-label="Solutions">
-                            <ul>
-                                <li>
-                                    <a href="/pharmacy-pos" aria-label="Pharmacy POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Pharmacy POS</a>
-                                </li>
-                                <li>
-                                    <a href="/super-shop-pos" aria-label="Super Shop POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Super Shop POS</a>
-                                </li>
-                                <li>
-                                    <a href="/restaurant-pos" aria-label="Restaurant POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Restaurant POS</a>
-                                </li>
-                                <li>
-                                    <a href="/fashion-pos" aria-label="Fashion POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Fashion POS</a>
-                                </li>
-                                <li>
-                                    <a href="/retail-pos" aria-label="Retail POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Retail POS</a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
+                <div class="container">
+                    <div class="footer-container">
+                        <!-- Company Info -->
+                        <div class="footer-col">
+                            <div class="footer-brand">
+                                <img class="footer-brand__logo" src="assets/images/footer-logo.png" width="54" height="54" loading="lazy" alt="Bonik POS logo" />
+                                <h3>Bonik POS Software</h3>
+                            </div>
+                            <p class="footer-about">
+                                Bonik POS is the leading Point of Sale software in Bangladesh, designed for businesses of all sizes. Manage sales, inventory, and customers with ease.
+                            </p>
+                            <div class="social-links">
+                                <a href="#" aria-label="Visit our Facebook Page"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our LinkedIn Profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our YouTube Channel"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
 
-                    <!-- Contact -->
-                    <div class="footer-col">
-                        <h4>Get in Touch</h4>
-                        <address>
-                            <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> <span>Dhaka, Bangladesh</span></p>
-                            <p><i class="fas fa-phone-alt" aria-hidden="true"></i> <a href="tel:+8801234567890" aria-label="Call Bonik POS Support">+880 1234-567890</a></p>
-                            <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:support@bonikpos.com" aria-label="Email Bonik POS Support">support@bonikpos.com</a></p>
-                        </address>
-                        <div class="social-links">
-                            <a href="#" aria-label="Visit our Facebook Page"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-                            <a href="#" aria-label="Visit our LinkedIn Profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-                            <a href="#" aria-label="Visit our YouTube Channel"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                        <!-- Quick Links -->
+                        <div class="footer-col">
+                            <h4><i class="fas fa-layer-group footer-icon" aria-hidden="true"></i> Quick Links</h4>
+                            <nav aria-label="Quick Links">
+                                <ul>
+                                    <li>
+                                        <a href="/" aria-label="Go to Home Page"><i class="fas fa-chevron-right" aria-hidden="true"></i> Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="/products" aria-label="View Our Products"><i class="fas fa-chevron-right" aria-hidden="true"></i> Our Products</a>
+                                    </li>
+                                    <li>
+                                        <a href="/solutions" aria-label="Explore Solutions"><i class="fas fa-chevron-right" aria-hidden="true"></i> Solutions</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pricing" aria-label="View Pricing Details"><i class="fas fa-chevron-right" aria-hidden="true"></i> Pricing</a>
+                                    </li>
+                                    <li>
+                                        <a href="/contact" aria-label="Contact Us"><i class="fas fa-chevron-right" aria-hidden="true"></i> Contact Us</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                        <!-- Solutions -->
+                        <div class="footer-col">
+                            <h4><i class="fas fa-headphones footer-icon" aria-hidden="true"></i> Solutions</h4>
+                            <nav aria-label="Solutions">
+                                <ul>
+                                    <li>
+                                        <a href="/inventory-pos" aria-label="Inventory POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Inventory POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/super-shop-pos" aria-label="Super Shop POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Super Shop POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/restaurant-pos" aria-label="Restaurant POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Restaurant POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pharmacy-pos" aria-label="Pharmacy POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Pharmacy POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/retail-pos" aria-label="Retail POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Retail POS</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                        <!-- Contact -->
+                        <div class="footer-col">
+                            <h4>
+                                <svg class="footer-icon" viewBox="0 0 32 31" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="currentColor" d="M26.4 22.9l-5.2-2.2a1.1 1.1 0 0 0-1.3.3l-2.3 2.8A17.2 17.2 0 0 1 9.4 15.6l2.8-2.3a1.1 1.1 0 0 0 .3-1.3L10.3 6.8a1.1 1.1 0 0 0-1.3-.6l-4.8 1.1A1.1 1.1 0 0 0 3.3 8.4C3.3 20.3 13 30 24.9 30a1.1 1.1 0 0 0 1.1-.9l1.1-4.8a1.1 1.1 0 0 0-.7-1.4z" /><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M18.4 8.4a6 6 0 0 1 5.4 5.4M18.6 2.4a12 12 0 0 1 11.2 11.2" /></svg>
+                                Get in Touch
+                            </h4>
+                            <address class="footer-contact">
+                                <p><i class="fas fa-map-marker-alt footer-contact__icon" aria-hidden="true"></i> <span>Dhaka, Bangladesh</span></p>
+                                <p><i class="fas fa-phone-alt footer-contact__icon" aria-hidden="true"></i> <a href="tel:+8801234567890" aria-label="Call Bonik POS Support">+880 1234-567890</a></p>
+                                <p>
+                                    <svg class="footer-contact__icon" viewBox="0 0 30 22" aria-hidden="true" focusable="false"><rect x="1" y="1" width="28" height="20" rx="2.5" fill="#fff" stroke="#bfe9fd" stroke-width="1.2" /><path d="M3.5 3.8 15 12.6l11.5-8.8" fill="none" stroke="#3cc6f7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                    <a href="mailto:support@bonikpos.com" aria-label="Email Bonik POS Support">support@bonikpos.com</a>
+                                </p>
+                            </address>
+                            <div class="social-links">
+                                <a href="#" aria-label="Visit our Facebook Page"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our LinkedIn Profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our YouTube Channel"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1615,7 +1518,10 @@
 
             <!-- Bottom -->
             <div class="footer-bottom">
-                <p>© 2026 Bonik POS | All Rights Reserved.</p>
+                <div class="container footer-bottom__inner">
+                    <p class="footer-copy"><i class="far fa-copyright" aria-hidden="true"></i> <span>2026 Bonik POS | All Rights Reserved.</span></p>
+                    <p class="footer-tagline">Smart POS Solution for a Smarter Business</p>
+                </div>
             </div>
         </footer>
 

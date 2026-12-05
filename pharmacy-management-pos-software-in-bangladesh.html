@@ -1165,76 +1165,118 @@
                 Start footer area
          =============================================-->
         <footer class="footer">
-            <div class="container">
-                <div class="footer-container">
-                    <!-- Company Info -->
-                    <div class="footer-col">
-                        <h3>Bonik POS Software</h3>
-                        <p>
-                            Bonik POS is the leading Point of Sale software in Bangladesh, designed for businesses of all sizes. Manage sales, inventory, and customer experience with ease.
-                        </p>
-                    </div>
+            <!-- Layered top wave -->
+            <svg class="footer__wave" viewBox="0 296 1855 144" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <defs>
+                    <linearGradient id="fw-left" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1080" y2="0"><stop offset="0" stop-color="#016fca"/><stop offset="13.9%" stop-color="#0068c6"/><stop offset="23.1%" stop-color="#005ab8"/><stop offset="28.7%" stop-color="#0152ac"/><stop offset="31.9%" stop-color="#014faa"/><stop offset="40%" stop-color="#0272d0"/><stop offset="49.1%" stop-color="#016fcc"/><stop offset="57.4%" stop-color="#027ad1"/><stop offset="64.8%" stop-color="#038ada"/><stop offset="71.3%" stop-color="#0293df"/><stop offset="76.9%" stop-color="#01a0ea"/><stop offset="81.5%" stop-color="#09b1f4"/><stop offset="86.1%" stop-color="#08b8f6"/><stop offset="100%" stop-color="#08b8f6"/></linearGradient>
+                    <linearGradient id="fw-right" gradientUnits="userSpaceOnUse" x1="1150" y1="0" x2="1855" y2="0"><stop offset="0" stop-color="#0a6fd0"/><stop offset="45.4%" stop-color="#129fe3"/><stop offset="52.5%" stop-color="#0e94d8"/><stop offset="59.3%" stop-color="#0177cd"/><stop offset="66.7%" stop-color="#017fd1"/><stop offset="72.9%" stop-color="#0189d9"/><stop offset="84.3%" stop-color="#0393e3"/><stop offset="93.3%" stop-color="#06a8f0"/><stop offset="100%" stop-color="#1fb2f5"/></linearGradient>
+                    <linearGradient id="fw-hump" gradientUnits="userSpaceOnUse" x1="0" y1="325" x2="0" y2="440"><stop offset="0" stop-color="#00356c"/><stop offset="17.4%" stop-color="#003166"/><stop offset="43.5%" stop-color="#012d5f"/><stop offset="69.6%" stop-color="#012b5a"/><stop offset="100%" stop-color="#01274f"/></linearGradient>
+                    <radialGradient id="fw-glow" gradientUnits="userSpaceOnUse" cx="1855" cy="420" r="620" gradientTransform="translate(0 420) scale(1 .4194) translate(0 -420)"><stop offset="0" stop-color="#013668"/><stop offset="1" stop-color="#013668" stop-opacity="0"/></radialGradient>
+                    <linearGradient id="fw-fade" gradientUnits="userSpaceOnUse" x1="1150" y1="0" x2="1300" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+                    <mask id="fw-navy-mask" maskUnits="userSpaceOnUse" x="0" y="296" width="1855" height="170"><rect x="0" y="296" width="1855" height="170" fill="url(#fw-fade)"/></mask>
+                    <linearGradient id="fw-navy" gradientUnits="userSpaceOnUse" x1="0" y1="345" x2="0" y2="440"><stop offset="0" stop-color="#002a57"/><stop offset="100%" stop-color="#012651"/></linearGradient>
+                </defs>
+                <path fill="#c6e4fd" d="M0 327C9.7 325.8 38.7 321.8 58 320C77.3 318.2 96.7 317 116 316C135.3 315 154.7 313.5 174 314C193.3 314.5 212.7 316.7 232 319C251.3 321.3 270.7 324.3 290 328C309.3 331.7 328.7 337.8 348 341C367.3 344.2 386.7 346.2 406 347C425.3 347.8 444.7 346.8 464 346C483.3 345.2 502.7 343.5 522 342C541.3 340.5 560.7 338.5 580 337C599.3 335.5 618.7 334 638 333C657.3 332 676.7 331.2 696 331C715.3 330.8 734.7 331.2 754 332C773.3 332.8 792.7 334.2 812 336C831.3 337.8 850.7 340.5 870 343C889.3 345.5 908.7 348.8 928 351C947.3 353.2 966.7 355.5 986 356C1005.3 356.5 1024.7 354.8 1044 354C1063.3 353.2 1082.7 352.7 1102 351C1121.3 349.3 1140.7 346.8 1160 344C1179.3 341.2 1198.7 336.5 1218 334C1237.3 331.5 1256.7 330.5 1276 329C1295.3 327.5 1314.7 325.8 1334 325C1353.3 324.2 1372.7 324 1392 324C1411.3 324 1430.7 325.8 1450 325C1469.3 324.2 1488.7 321.2 1508 319C1527.3 316.8 1546.7 313.8 1566 312C1585.3 310.2 1604.7 308.7 1624 308C1643.3 307.3 1662.7 307 1682 308C1701.3 309 1720.7 311.5 1740 314C1759.3 316.5 1778.8 320.2 1798 323C1817.2 325.8 1845.5 329.7 1855 331L1855 440L0 440Z"/>
+                <path fill="url(#fw-right)" d="M1150 382C1171.7 379.7 1241.7 373.3 1280 368C1318.3 362.7 1353.3 355.3 1380 350C1406.7 344.7 1424.7 340 1440 336C1455.3 332 1461.3 328.7 1472 326C1482.7 323.3 1493.3 321.7 1504 320C1514.7 318.3 1525.3 317.2 1536 316C1546.7 314.8 1557.3 314 1568 313C1578.7 312 1589.3 310.8 1600 310C1610.7 309.2 1621.3 308.3 1632 308C1642.7 307.7 1653.3 307.7 1664 308C1674.7 308.3 1685.3 309.2 1696 310C1706.7 310.8 1717.3 311.7 1728 313C1738.7 314.3 1749.3 316 1760 318C1770.7 320 1781.3 322.3 1792 325C1802.7 327.7 1813.5 330.8 1824 334C1834.5 337.2 1849.8 342.3 1855 344L1855 440L1150 440Z"/>
+                <path fill="url(#fw-left)" d="M0 347C2.7 345.8 10.7 342 16 340C21.3 338 26.7 336.7 32 335C37.3 333.3 42.7 331.5 48 330C53.3 328.5 58.7 327.2 64 326C69.3 324.8 74.7 324 80 323C85.3 322 90.7 320.8 96 320C101.3 319.2 106.7 318.7 112 318C117.3 317.3 121.7 316.5 128 316C134.3 315.5 141.3 315.2 150 315C158.7 314.8 170.3 314.7 180 315C189.7 315.3 198 316 208 317C218 318 229.3 319.3 240 321C250.7 322.7 261.3 325 272 327C282.7 329 293.3 331 304 333C314.7 335 325 337 336 339C347 341 359.3 343.3 370 345C380.7 346.7 389.7 348.2 400 349C410.3 349.8 421.3 350.2 432 350C442.7 349.8 453.3 348.8 464 348C474.7 347.2 485.3 346 496 345C506.7 344 517.3 343 528 342C538.7 341 549.3 340 560 339C570.7 338 581.3 336.8 592 336C602.7 335.2 613.3 334.5 624 334C634.7 333.5 643.3 333.3 656 333C668.7 332.7 684 332.2 700 332C716 331.8 738 331.7 752 332C766 332.3 773.3 333.2 784 334C794.7 334.8 805.3 336 816 337C826.7 338 837.3 338.7 848 340C858.7 341.3 869.3 343.5 880 345C890.7 346.5 901.3 347.5 912 349C922.7 350.5 932.7 351.8 944 354C955.3 356.2 967.3 359 980 362C992.7 365 1003.3 367.7 1020 372C1036.7 376.3 1070 385.3 1080 388L1080 440L0 440Z"/>
+                <path fill="#00326a" d="M0 366C5 363.8 20 356.7 30 353C40 349.3 50 346.7 60 344C70 341.3 80.8 338.8 90 337C99.2 335.2 105 334 115 333C125 332 135.8 331.3 150 331C164.2 330.7 183.3 330 200 331C216.7 332 233.3 334.8 250 337C266.7 339.2 283.3 342 300 344C316.7 346 335.8 347.8 350 349C364.2 350.2 373.3 349.7 385 351C396.7 352.3 414.2 356 420 357L420 440L0 440Z"/>
+                <path fill="url(#fw-hump)" d="M1150 368C1158.3 367.5 1186.3 366 1200 365C1213.7 364 1221.3 363.2 1232 362C1242.7 360.8 1256 359.2 1264 358C1272 356.8 1272 356.5 1280 355C1288 353.5 1301.3 351 1312 349C1322.7 347 1333.3 344.8 1344 343C1354.7 341.2 1365.3 339.7 1376 338C1386.7 336.3 1397.3 334.5 1408 333C1418.7 331.5 1431 330 1440 329C1449 328 1453.7 327.2 1462 327C1470.3 326.8 1480.3 327.5 1490 328C1499.7 328.5 1509.7 329.2 1520 330C1530.3 330.8 1541.3 331.7 1552 333C1562.7 334.3 1576 336.7 1584 338C1592 339.3 1594.7 339.8 1600 341C1605.3 342.2 1610.7 343.7 1616 345C1621.3 346.3 1626.7 347.7 1632 349C1637.3 350.3 1642.7 351.3 1648 353C1653.3 354.7 1658.7 357.2 1664 359C1669.3 360.8 1674.7 362.2 1680 364C1685.3 365.8 1690.7 368 1696 370C1701.3 372 1706.7 373.8 1712 376C1717.3 378.2 1722.7 380.8 1728 383C1733.3 385.2 1738.7 387 1744 389C1749.3 391 1754.7 393.2 1760 395C1765.3 396.8 1770.7 398.3 1776 400C1781.3 401.7 1786.7 403.5 1792 405C1797.3 406.5 1802.7 407.7 1808 409C1813.3 410.3 1818.7 412 1824 413C1829.3 414 1834.8 414.3 1840 415C1845.2 415.7 1852.5 416.7 1855 417L1855 460L1150 460Z"/>
+                <path fill="url(#fw-glow)" d="M1150 368C1158.3 367.5 1186.3 366 1200 365C1213.7 364 1221.3 363.2 1232 362C1242.7 360.8 1256 359.2 1264 358C1272 356.8 1272 356.5 1280 355C1288 353.5 1301.3 351 1312 349C1322.7 347 1333.3 344.8 1344 343C1354.7 341.2 1365.3 339.7 1376 338C1386.7 336.3 1397.3 334.5 1408 333C1418.7 331.5 1431 330 1440 329C1449 328 1453.7 327.2 1462 327C1470.3 326.8 1480.3 327.5 1490 328C1499.7 328.5 1509.7 329.2 1520 330C1530.3 330.8 1541.3 331.7 1552 333C1562.7 334.3 1576 336.7 1584 338C1592 339.3 1594.7 339.8 1600 341C1605.3 342.2 1610.7 343.7 1616 345C1621.3 346.3 1626.7 347.7 1632 349C1637.3 350.3 1642.7 351.3 1648 353C1653.3 354.7 1658.7 357.2 1664 359C1669.3 360.8 1674.7 362.2 1680 364C1685.3 365.8 1690.7 368 1696 370C1701.3 372 1706.7 373.8 1712 376C1717.3 378.2 1722.7 380.8 1728 383C1733.3 385.2 1738.7 387 1744 389C1749.3 391 1754.7 393.2 1760 395C1765.3 396.8 1770.7 398.3 1776 400C1781.3 401.7 1786.7 403.5 1792 405C1797.3 406.5 1802.7 407.7 1808 409C1813.3 410.3 1818.7 412 1824 413C1829.3 414 1834.8 414.3 1840 415C1845.2 415.7 1852.5 416.7 1855 417L1855 460L1150 460Z"/>
+                <path fill="url(#fw-navy)" mask="url(#fw-navy-mask)" d="M0 398C2.7 397.2 10.7 394.8 16 393C21.3 391.2 26.7 388.8 32 387C37.3 385.2 42.7 383.5 48 382C53.3 380.5 58.7 379.3 64 378C69.3 376.7 74.7 375.3 80 374C85.3 372.7 90.7 371.2 96 370C101.3 368.8 106.7 368 112 367C117.3 366 122.7 365 128 364C133.3 363 138.7 362 144 361C149.3 360 154.7 358.8 160 358C165.3 357.2 170.7 356.5 176 356C181.3 355.5 186.7 355.5 192 355C197.3 354.5 202.7 353.5 208 353C213.3 352.5 216 352.5 224 352C232 351.5 245.3 350.5 256 350C266.7 349.5 274.7 349.3 288 349C301.3 348.7 325.3 347.8 336 348C346.7 348.2 344 349.3 352 350C360 350.7 373.3 351.3 384 352C394.7 352.7 405.3 352.8 416 354C426.7 355.2 437.3 357.7 448 359C458.7 360.3 469.3 361.2 480 362C490.7 362.8 501.3 363.5 512 364C522.7 364.5 528 364.8 544 365C560 365.2 592 365.2 608 365C624 364.8 629.3 364.5 640 364C650.7 363.5 661.3 362.5 672 362C682.7 361.5 693.3 361.5 704 361C714.7 360.5 725.3 359.5 736 359C746.7 358.5 757.3 358.5 768 358C778.7 357.5 789.3 356.5 800 356C810.7 355.5 816 355.2 832 355C848 354.8 877.3 355 896 355C914.7 355 930.7 354.7 944 355C957.3 355.3 965.3 356.3 976 357C986.7 357.7 997.3 358.3 1008 359C1018.7 359.7 1029.3 360.3 1040 361C1050.7 361.7 1061.3 362.3 1072 363C1082.7 363.7 1093.3 364.3 1104 365C1114.7 365.7 1125.3 366.7 1136 367C1146.7 367.3 1157.3 367.3 1168 367C1178.7 366.7 1189.3 365.7 1200 365C1210.7 364.3 1220.3 361.3 1232 363C1243.7 364.7 1257 370.2 1270 375C1283 379.8 1295 388.8 1310 392C1325 395.2 1341.7 393 1360 394C1378.3 395 1400 396.5 1420 398C1440 399.5 1461.7 401.3 1480 403C1498.3 404.7 1516.7 405.5 1530 408C1543.3 410.5 1550 413.3 1560 418C1570 422.7 1580 429.3 1590 436C1600 442.7 1615 454.3 1620 458L1620 460L0 460Z"/>
+            </svg>
 
-                    <!-- Quick Links -->
-                    <div class="footer-col">
-                        <h4>Quick Links</h4>
-                        <nav aria-label="Quick Links">
-                            <ul>
-                                <li>
-                                    <a href="/" aria-label="Go to Home Page"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Home</a>
-                                </li>
-                                <li>
-                                    <a href="/products" aria-label="View Our Products"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Our Products</a>
-                                </li>
-                                <li>
-                                    <a href="/solutions" aria-label="Explore Solutions"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Solutions</a>
-                                </li>
-                                <li>
-                                    <a href="/pricing" aria-label="View Pricing Details"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Pricing</a>
-                                </li>
-                                <li>
-                                    <a href="/contact" aria-label="Contact Us"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Contact Us</a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
+            <div class="footer__main">
+                <!-- Corner wave -->
+                <svg class="footer__corner" viewBox="1640 649 215 103" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <defs><linearGradient id="fw-corner" gradientUnits="userSpaceOnUse" x1="1855" y1="649" x2="1688" y2="770"><stop offset="0" stop-color="#02376d"/><stop offset="100%" stop-color="#015494"/></linearGradient></defs>
+                    <path fill="url(#fw-corner)" d="M1640 751C1641.7 750.3 1644.2 749.3 1650 747C1655.8 744.7 1666.7 740.5 1675 737C1683.3 733.5 1691.7 730.2 1700 726C1708.3 721.8 1716.7 716.8 1725 712C1733.3 707.2 1741.7 702.2 1750 697C1758.3 691.8 1766.7 686 1775 681C1783.3 676 1791.7 671 1800 667C1808.3 663 1815.8 660.2 1825 657C1834.2 653.8 1850 649.5 1855 648L1855 752Z"/>
+                </svg>
 
-                    <!-- Solutions -->
-                    <div class="footer-col">
-                        <h4>Solutions</h4>
-                        <nav aria-label="Solutions">
-                            <ul>
-                                <li>
-                                    <a href="/pharmacy-pos" aria-label="Pharmacy POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Pharmacy POS</a>
-                                </li>
-                                <li>
-                                    <a href="/super-shop-pos" aria-label="Super Shop POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Super Shop POS</a>
-                                </li>
-                                <li>
-                                    <a href="/restaurant-pos" aria-label="Restaurant POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Restaurant POS</a>
-                                </li>
-                                <li>
-                                    <a href="/fashion-pos" aria-label="Fashion POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Fashion POS</a>
-                                </li>
-                                <li>
-                                    <a href="/retail-pos" aria-label="Retail POS Solution"><i class="fas fa-angle-double-right" aria-hidden="true"></i> Retail POS</a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
+                <div class="container">
+                    <div class="footer-container">
+                        <!-- Company Info -->
+                        <div class="footer-col">
+                            <div class="footer-brand">
+                                <img class="footer-brand__logo" src="assets/images/footer-logo.png" width="54" height="54" loading="lazy" alt="Bonik POS logo" />
+                                <h3>Bonik POS Software</h3>
+                            </div>
+                            <p class="footer-about">
+                                Bonik POS is the leading Point of Sale software in Bangladesh, designed for businesses of all sizes. Manage sales, inventory, and customers with ease.
+                            </p>
+                            <div class="social-links">
+                                <a href="#" aria-label="Visit our Facebook Page"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our LinkedIn Profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our YouTube Channel"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
 
-                    <!-- Contact -->
-                    <div class="footer-col">
-                        <h4>Get in Touch</h4>
-                        <address>
-                            <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> <span>Dhaka, Bangladesh</span></p>
-                            <p><i class="fas fa-phone-alt" aria-hidden="true"></i> <a href="tel:+8801234567890" aria-label="Call Bonik POS Support">+880 1234-567890</a></p>
-                            <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:support@bonikpos.com" aria-label="Email Bonik POS Support">support@bonikpos.com</a></p>
-                        </address>
-                        <div class="social-links">
-                            <a href="#" aria-label="Visit our Facebook Page"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-                            <a href="#" aria-label="Visit our LinkedIn Profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-                            <a href="#" aria-label="Visit our YouTube Channel"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                        <!-- Quick Links -->
+                        <div class="footer-col">
+                            <h4><i class="fas fa-layer-group footer-icon" aria-hidden="true"></i> Quick Links</h4>
+                            <nav aria-label="Quick Links">
+                                <ul>
+                                    <li>
+                                        <a href="/" aria-label="Go to Home Page"><i class="fas fa-chevron-right" aria-hidden="true"></i> Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="/products" aria-label="View Our Products"><i class="fas fa-chevron-right" aria-hidden="true"></i> Our Products</a>
+                                    </li>
+                                    <li>
+                                        <a href="/solutions" aria-label="Explore Solutions"><i class="fas fa-chevron-right" aria-hidden="true"></i> Solutions</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pricing" aria-label="View Pricing Details"><i class="fas fa-chevron-right" aria-hidden="true"></i> Pricing</a>
+                                    </li>
+                                    <li>
+                                        <a href="/contact" aria-label="Contact Us"><i class="fas fa-chevron-right" aria-hidden="true"></i> Contact Us</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                        <!-- Solutions -->
+                        <div class="footer-col">
+                            <h4><i class="fas fa-headphones footer-icon" aria-hidden="true"></i> Solutions</h4>
+                            <nav aria-label="Solutions">
+                                <ul>
+                                    <li>
+                                        <a href="/inventory-pos" aria-label="Inventory POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Inventory POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/super-shop-pos" aria-label="Super Shop POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Super Shop POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/restaurant-pos" aria-label="Restaurant POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Restaurant POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pharmacy-pos" aria-label="Pharmacy POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Pharmacy POS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/retail-pos" aria-label="Retail POS Solution"><i class="fas fa-chevron-right" aria-hidden="true"></i> Retail POS</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                        <!-- Contact -->
+                        <div class="footer-col">
+                            <h4>
+                                <svg class="footer-icon" viewBox="0 0 32 31" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="currentColor" d="M26.4 22.9l-5.2-2.2a1.1 1.1 0 0 0-1.3.3l-2.3 2.8A17.2 17.2 0 0 1 9.4 15.6l2.8-2.3a1.1 1.1 0 0 0 .3-1.3L10.3 6.8a1.1 1.1 0 0 0-1.3-.6l-4.8 1.1A1.1 1.1 0 0 0 3.3 8.4C3.3 20.3 13 30 24.9 30a1.1 1.1 0 0 0 1.1-.9l1.1-4.8a1.1 1.1 0 0 0-.7-1.4z" /><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M18.4 8.4a6 6 0 0 1 5.4 5.4M18.6 2.4a12 12 0 0 1 11.2 11.2" /></svg>
+                                Get in Touch
+                            </h4>
+                            <address class="footer-contact">
+                                <p><i class="fas fa-map-marker-alt footer-contact__icon" aria-hidden="true"></i> <span>Dhaka, Bangladesh</span></p>
+                                <p><i class="fas fa-phone-alt footer-contact__icon" aria-hidden="true"></i> <a href="tel:+8801234567890" aria-label="Call Bonik POS Support">+880 1234-567890</a></p>
+                                <p>
+                                    <svg class="footer-contact__icon" viewBox="0 0 30 22" aria-hidden="true" focusable="false"><rect x="1" y="1" width="28" height="20" rx="2.5" fill="#fff" stroke="#bfe9fd" stroke-width="1.2" /><path d="M3.5 3.8 15 12.6l11.5-8.8" fill="none" stroke="#3cc6f7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                                    <a href="mailto:support@bonikpos.com" aria-label="Email Bonik POS Support">support@bonikpos.com</a>
+                                </p>
+                            </address>
+                            <div class="social-links">
+                                <a href="#" aria-label="Visit our Facebook Page"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our LinkedIn Profile"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Visit our YouTube Channel"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1242,7 +1284,10 @@
 
             <!-- Bottom -->
             <div class="footer-bottom">
-                <p>© 2026 Bonik POS | All Rights Reserved.</p>
+                <div class="container footer-bottom__inner">
+                    <p class="footer-copy"><i class="far fa-copyright" aria-hidden="true"></i> <span>2026 Bonik POS | All Rights Reserved.</span></p>
+                    <p class="footer-tagline">Smart POS Solution for a Smarter Business</p>
+                </div>
             </div>
         </footer>
 
