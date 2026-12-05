@@ -3018,10 +3018,10 @@ svg.footer-contact__icon { height: 15.8px; }
    /* wide screens: dark behind the text on the left, artwork left bright on the right */
    --hero-shade:
       var(--hero-grain) 0 0 / 160px 160px repeat,
-      linear-gradient(180deg, rgba(1, 8, 24, 0.55) 0%, rgba(1, 8, 24, 0) 24%),
-      linear-gradient(0deg, rgba(1, 8, 24, 0.75) 0%, rgba(1, 8, 24, 0) 32%),
-      linear-gradient(90deg, rgba(1, 9, 28, 0.92) 0%, rgba(2, 14, 40, 0.78) 32%, rgba(3, 22, 60, 0.36) 62%, rgba(3, 22, 60, 0.10) 100%),
-      linear-gradient(120deg, rgba(0, 77, 128, 0.28) 0%, rgba(0, 162, 226, 0.06) 100%);
+      linear-gradient(180deg, rgba(1, 8, 24, 0.35) 0%, rgba(1, 8, 24, 0) 22%),
+      linear-gradient(0deg, rgba(1, 8, 24, 0.45) 0%, rgba(1, 8, 24, 0) 28%),
+      linear-gradient(90deg, rgba(1, 9, 28, 0.66) 0%, rgba(2, 14, 40, 0.50) 32%, rgba(3, 22, 60, 0.18) 62%, rgba(3, 22, 60, 0) 100%),
+      linear-gradient(120deg, rgba(0, 77, 128, 0.18) 0%, rgba(0, 162, 226, 0.04) 100%);
    --hero-glow:
       radial-gradient(38% 46% at 78% 32%, rgba(0, 162, 226, 0.32) 0%, rgba(0, 162, 226, 0) 70%),
       radial-gradient(34% 42% at 14% 78%, rgba(48, 142, 202, 0.20) 0%, rgba(48, 142, 202, 0) 70%);
@@ -3031,8 +3031,8 @@ svg.footer-contact__icon { height: 15.8px; }
    :root {
       --hero-shade:
          var(--hero-grain) 0 0 / 160px 160px repeat,
-         linear-gradient(180deg, rgba(1, 9, 28, 0.50) 0%, rgba(1, 9, 28, 0.36) 15%, rgba(1, 9, 28, 0.70) 32%, rgba(1, 9, 28, 0.74) 74%, rgba(1, 9, 28, 0.58) 88%, rgba(1, 8, 24, 0.85) 100%),
-         linear-gradient(120deg, rgba(0, 77, 128, 0.30) 0%, rgba(0, 162, 226, 0.06) 100%);
+         linear-gradient(180deg, rgba(1, 9, 28, 0.32) 0%, rgba(1, 9, 28, 0.20) 15%, rgba(1, 9, 28, 0.48) 32%, rgba(1, 9, 28, 0.52) 74%, rgba(1, 9, 28, 0.36) 88%, rgba(1, 8, 24, 0.58) 100%),
+         linear-gradient(120deg, rgba(0, 77, 128, 0.18) 0%, rgba(0, 162, 226, 0.04) 100%);
       --hero-glow:
          radial-gradient(60% 34% at 80% 14%, rgba(0, 162, 226, 0.30) 0%, rgba(0, 162, 226, 0) 70%),
          radial-gradient(60% 30% at 10% 92%, rgba(48, 142, 202, 0.20) 0%, rgba(48, 142, 202, 0) 70%);
