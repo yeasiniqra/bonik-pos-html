@@ -2425,7 +2425,7 @@ blockquote.ps-blockquote .copy-content span > a {
   margin-top: -10px; /* wave starts right under the partner cards */
   padding-top: 6.577vw; /* 125.13px of the 1902.63px mock: wave band above the columns */
   color: #fff;
-  font-family: "Segoe UI", "Segoe UI Web (West European)", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-family-primary);
 }
 
 /* Layered top wave (pale back wave, blue/cyan waves, navy crests, navy front) */
@@ -2488,8 +2488,7 @@ blockquote.ps-blockquote .copy-content span > a {
 .footer-brand__logo {
   flex: none;
   width: 54.61px;
-  height: 54.61px;
-  border-radius: 5.74px;
+  height: auto; /* site logo, 559x564 */
 }
 .footer-col h3 {
   margin: 0;
@@ -2532,7 +2531,7 @@ blockquote.ps-blockquote .copy-content span > a {
   line-height: 22.03px;
 }
 .footer-about {
-  max-width: 287px; /* the design wraps before "software" */
+  max-width: 300px; /* the design wraps before "software" */
   margin-top: 10.88px !important;
 }
 
@@ -2618,7 +2617,7 @@ svg.footer-contact__icon { height: 15.8px; }
   transition: color 0.3s ease;
 }
 .footer-contact a[href^="mailto"] {
-  font-size: 18.2px; /* the design sets the e-mail slightly wider */
+  font-size: 16.53px; /* same width as the design's e-mail, fits the column */
 }
 .footer-contact a:hover {
   color: #8fd8ff;
@@ -2710,7 +2709,6 @@ svg.footer-contact__icon { height: 15.8px; }
   position: relative;
   font-size: 14.77px;
   font-style: italic;
-  letter-spacing: 0.31px;
 }
 .footer-tagline::before,
 .footer-tagline::after {
@@ -2721,12 +2719,12 @@ svg.footer-contact__icon { height: 15.8px; }
   margin-top: -0.72px;
 }
 .footer-tagline::before {
-  right: calc(100% + 14.36px);
+  right: calc(100% + 13.16px);
   width: 45.13px;
   background: linear-gradient(90deg, rgba(16, 101, 161, 0.25), #1065a1 35%);
 }
 .footer-tagline::after {
-  left: calc(100% + 13.64px);
+  left: calc(100% + 12.5px);
   width: 38.98px;
   background: linear-gradient(90deg, #1065a1 65%, rgba(16, 101, 161, 0.25));
 }
@@ -3428,9 +3426,6 @@ img{
 /* Ported from the Bonik POS 2026 redesign. Everything is scoped to .key-core so the
    site-wide h3 / p / a / .container rules cannot leak in. Only transform + opacity animate. */
 
-@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/poppins-400.woff2") format("woff2"); }
-@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/poppins-600.woff2") format("woff2"); }
-@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/poppins-700.woff2") format("woff2"); }
 
 .key-core {
    /* design tokens of the source design, kept local to this section */
@@ -3441,7 +3436,7 @@ img{
    --c-line: #e2eaf4;
    --c-bg-soft: #f4f8fd;
    --c-focus: #ffb020;
-   --ff-base: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+   --ff-base: var(--font-family-primary);
    --fs-h2: clamp(1.5rem, 1.2rem + 1.4vw, 2.125rem);
    --fs-xs: 0.75rem;
    --sp-2: 0.5rem;
@@ -3544,7 +3539,7 @@ img{
    --ci-ink: #16243d;
    position: relative;
    container-type: inline-size;
-   font-family: "Space Grotesk", var(--ff-base);
+   font-family: var(--ff-base);
 }
 .core__backdrop, .core__hub { display: none; }
 .core__list { display: grid; gap: var(--sp-3); margin: 0; padding: 0; list-style: none; }
